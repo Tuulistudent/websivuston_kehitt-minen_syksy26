@@ -21,10 +21,11 @@ h3 {
 }
 .navbar {
   background-color: #133c09;
-  width: 130%;
-  margin-left: -160px;
+  width: auto;
+  margin-left: -80px;
+  margin-right: -80px;
   padding: 30px;
-  border-radius: 50px;
+  border-radius: 0 0 50px 50px;
   margin-bottom: 50px;
 }
 .navbar ul {
@@ -126,7 +127,7 @@ img {
     transform: rotate(0deg);
   }
   to {
-    left: 800px;
+    left:100%;
     transform: rotate(360deg);
   }
 }
@@ -175,4 +176,21 @@ form {
     left: 0;
     top: 0;
     color: #133c094b;
+}
+.responsive-box {
+  padding: 20px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+@media (max-width: 600px) {
+  .responsive-box {
+    background-color: rgba(234, 185, 193, 0.824);
+  }
+}
+
+@media (min-width: 601px) {
+  .responsive-box {
+    background-color: #133c094b;
+  }
 }
