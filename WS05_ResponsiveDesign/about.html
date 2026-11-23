@@ -20,18 +20,20 @@
 <body>
     <div class="card">
     <header>
-        <nav class="navbar">
-            <ul>
-                <li><a href="about.html">About</a></li>
-                <li><a href="#courses">Ongoing courses</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+        <nav>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">Menu</label>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
         </nav>
     </header>
 <main>
     <section id="about">
         <h2>About</h2>
-        <img src="./images/meandurho.jpg" alt="Me and my dog" width="400"> 
+        <img src="./images/meandurho.jpg" alt="Me and my dog" class="responsive-image"> 
         <h3>My Hobbies</h3>
         <div class="grid-container">
         <div class="grid-item img">
