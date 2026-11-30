@@ -1,0 +1,156 @@
+:root{
+    --color-green:#244B3B;
+    --color-lgreen:#49735C;
+    --color-white:#F5F6F2;
+}
+
+body {
+    background-color: var(--color-white)
+}
+
+
+/* DESKTOP-NAVIGAATIO */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 70px;
+    height: 100vh;
+    background-color: var(--color-green);
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.sidebar:hover {
+    width: 190px;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-height: 45px;
+    padding: 10px;
+    color: var(--color-white);
+    text-decoration: none;
+    white-space: nowrap;
+    border-radius: 30px;
+}
+
+.sidebar a:hover {
+    background-color: var(--color-lgreen);
+}
+
+.sidebar i {
+    font-size: 22px;
+    min-width: 25px;
+    text-align: center;
+}
+
+.sidebar span {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.sidebar:hover span {
+    opacity: 1;
+}
+
+
+
+/* MOBIILINAVIGAATIO */
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-button {
+    display: none;
+}
+
+.mobile-sidebar {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    
+    .sidebar {
+        display: none;
+    }
+    
+    .menu-button {
+        display: flex;
+        position: fixed;
+        top: 15px;
+        left: 15px;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: var(--color-green);
+        color: var(--color-white);
+        font-size: 24px;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .mobile-sidebar {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        left: -160px;
+        width: 160px;
+        height: 100vh;
+        background-color: var(--color-green);
+        padding: 20px;
+        gap: 10px;
+        transition: left 0.3s ease;
+        z-index: 1001;
+    }
+    
+    #menu-toggle:checked ~ .mobile-sidebar {
+        left: 0;
+    }
+    
+    .overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background-color: rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+    }
+    
+    #menu-toggle:checked ~ .overlay {
+        display: block;
+    }
+    
+    .mobile-sidebar a {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding: 12px 10px;
+        color: var(--color-white);
+        text-decoration: none;
+        white-space: nowrap;
+        border-radius: 30px;    
+    }
+    
+    .mobile-sidebar i {
+        font-size: 21px;
+        width: 25px;
+        text-align: center;
+    }
+    
+    .close-button {
+        display: block;
+        text-align: right;
+        color: var(--color-white);
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+}
