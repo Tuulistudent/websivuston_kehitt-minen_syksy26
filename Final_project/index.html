@@ -33,16 +33,16 @@
         </a>
 
         <div class="nav-dropdown">
-        <a href="animals.html" class="dropdown-title">
-            <i class="bi bi-heart"></i>
-            <span>Eläimet</span>
-        </a>
+            <a href="animals.html" class="dropdown-title">
+                <i class="bi bi-heart"></i>
+                <span>Eläimet</span>
+            </a>
 
-        <ul class="submenu">
-            <li><a href="animals.html#alli">Alli</a></li>
-            <li><a href="animals.html#asta">Asta</a></li>
-            <li><a href="animals.html#urho">Urho</a></li>
-        </ul>
+            <ul class="submenu">
+                <li><a href="animals.html#alli">Alli</a></li>
+                <li><a href="animals.html#asta">Asta</a></li>
+                <li><a href="animals.html#urho">Urho</a></li>
+            </ul>
         </div>
     </nav>
 
@@ -88,55 +88,63 @@
         <h2>Tervetuloa hallinnoimaan lemmikkiesi arkea!</h2>
     </header>
 
-    
-     <div class="responsive-container">
-      <div class="column" href="diary.html">
-                <i class="bi bi-plus"></i>
-                <span>Lisää merkintä</span>
-            </div>
-      <div class="column">
-                <i class="bi bi-plus"></i>
-                <span>Joku nappi tai muu</span>
-            </div>
-    </div>
-    
-    <div class="flex-container">
-        <div class="card">
-                <div class="card-header">
-                    Tulevat tapahtumat
-                </div>
-                <div class="card-body">
-
-                </div>
-            </div>
-        <div class="box">
-                <strong>05.12.</strong>
-                <p class="mb-0">Alli - kengitys</p>
-                <small>09.00</small>
-        </div>
-        <div class="box">
-            <strong>07.12.</strong>
-            <p class="mb-0">Urho - rokotus</p>
-            <small>13.30</small>
-        </div>
-        <div class="box">
-            <strong>10.12.</strong>
-            <p class="mb-0">Asta - kontrollikäynti</p>
-            <small>11.00</small>
-        </div>
-        <a href="calendar.html">
-            Siirry kalenteriin </a>
-    </div>
-
     <main>
         <section>
-            
-              
+            <div class="responsive-container">
+                <div class="action-card" href="diary.html">
+                    <i class="bi bi-plus-circle"></i>
+                    <span>Lisää merkintä</span>
+                </div>
+                <div class="action-card">
+                    <i class="bi bi-calendar-plus"></i>
+                    <span>Lisää tapahtuma</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="grid-container">
+            <h4> Eläimeni</h4>
+                <div class="grid-item">
+                    <img src="/Final_project/images/alli.jpg" alt="Alli" class="responsive-image">
+                </div>
+                <div class="grid-item">
+                    <img src="/Final_project/images/asta.jpg" alt="Asta" class="responsive-image">
+                </div>
+                <div class="grid-item">
+                    <img src="/Final_project/images/urho.jpg" alt="Urho" class="responsive-image">
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="sidebar-calendar">
+                <h3>Tulevat tapahtumat</h3>
+                <div class="flex-container">
+                    <div class="box">
+                        <p>pvm</p>
+                        <p>kuka - mitä</p>
+                        <p>aika</p>
+                    </div>
+                    <div class="box">
+                        <p>pvm</p>
+                        <p>kuka - mitä</p>
+                        <p>aika</p>
+                    </div>
+                    <div class="box">
+                        <strong>10.12.</strong>
+                        <p class="mb-0">Asta - kontrollikäynti</p>
+                        <small>11.00</small>
+                    </div>
+                    <a href="calendar.html">
+                        Siirry kalenteriin </a>
+                </div>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>Copyright 2026 Tuuli Toivonen</p>
+        <p>Copyright 2026 Otusto</p>
     </footer>
 
 </body>
