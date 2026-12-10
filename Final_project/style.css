@@ -9,14 +9,43 @@
     --border-radius-box: 30px;
 }
 
+
+
+@media (min-width: 480px) {
+
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
 body {
-    margin-left: 100px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 30px;
+    box-sizing: border-box;
+}
+}
+
+body {
+    margin-left: 90px;
     background-color: var(--color-white);
     transition: 0.5s ease;
 }
 
 body:has(.sidebar:hover) {
-    margin-left: 210px;
+    margin-left: 200px;
 }
 
 @media (max-width: 480px) {
@@ -24,16 +53,30 @@ body:has(.sidebar:hover) {
         margin-left: 0px;    
     }
 }
- 
+
+footer {
+    margin-top: auto;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding:30px 30px 0px 0px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* KUVAKKEET */
+
 .lucide-icon {
-    width: 25px;
-    height: 25px;
-    stroke-width: 1.8;
+    width: 27px;
+    height: 27px;
+    stroke-width: 1.6;
     vertical-align: middle;
     flex-shrink: 0;
 }
 
-/* DESKTOP-NAVIGAATIO */
+/* ---------------------------- NAVIGAATIO ---------------------------- */
+
+/* DESKTOP */
 
 .sidebar {
     position: fixed;
@@ -116,7 +159,7 @@ body:has(.sidebar:hover) {
 }
 
 
-/* MOBIILINAVIGAATIO */
+/* MOBIILI */
 
 #menu-toggle {
     display: none;
@@ -150,7 +193,6 @@ body:has(.sidebar:hover) {
         align-items: center;
         justify-content: center;
         z-index: 1002;
-
     }
 
     .mobile-sidebar {
@@ -237,86 +279,488 @@ body:has(.sidebar:hover) {
 
 
 
-/* ---------------ETUSIVU--------------- */
+/* ---------------------------- ETUSIVU ---------------------------- */
 
 
-/* HEADER */
 
-h1 {
-    color: var(--color-green);
-    font-size: 40px;
+/* OVERVIEW--------------------------------------------------------------------------- */
+
+
+.home-container {
+    max-width: 1500px;
+    margin: 20px auto;
+    padding: 0 30px;
+}
+
+
+/* Tervetuloalue */
+
+.home-welcome {
+    background-color: var(--color-green);
+    color: var(--color-white);
+    border-radius: var(--border-radius-box);
+    padding: 45px;
+    margin-bottom: 50px;
+    text-align: center;
     
     @media (max-width: 480px) {
-        margin-top: 25px;
-        text-align: center;
+        padding: 40px;
+        margin: -10px -12px 25px -12px;
+        border-radius: 0 0 30px 30px;
+    }
 }
+
+.home-welcome h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.home-welcome p {
+    margin: 0;
+    opacity: 0.85;
+    
+    @media (max-width: 480px) {
+        padding: 0px 10px 0px 10px;
+    }
 }
 
 .title-logo {
 
     @media (min-width: 480px) {
         display: none;
-}
+    }
 
     @media (max-width: 480px) {
         width: 70px;
-        margin-right: -13px;
-}
+        margin-right: -10px;
+    }
 }
 
-h2 {
-    @media (max-width: 480px) {
-        text-align: center;
-        padding: 10px 40px 0px 40px;
+
+/* Pääruudukko */
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 20px;
+}
+
+.home-section {
+    background-color: var(--color-mist);
+    border: 1px solid var(--color-mist);
+    border-radius: 30px;
+    padding: 25px;
+    min-width: 0;
+}
+
+.home-side-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* Osioiden otsikot */
+
+.home-section h2 {
+    color: var(--color-green);
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.home-text-link {
+    color: var(--color-lgreen);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.home-text-link:hover {
+    color: var(--color-green);
+}
+
+.home-heading-icon {
+    color: var(--color-lgreen);
+    font-size: 22px;
+}
+
+
+/* Eläinkortit */
+
+.home-animal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.home-animal-card {
+    position: relative;
+    display: block;
+    color: var(--color-green);
+    text-decoration: none;
+    background-color: var(--color-mist);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-animal-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(36, 75, 59, 0.12);
+}
+
+.home-animal-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.home-animal-card h3 {
+    padding: 13px 15px;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 5px;
+}
+
+.home-card-arrow {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: rgba(245, 246, 242, 0.9);
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Pikatoiminnot */
+
+.home-action-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.home-action-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px;
+    border-radius: 15px;
+    background-color: var(--color-mist);
+    color: var(--color-green);
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.home-action-card:hover {
+    background-color: #dce5dc;
+}
+
+.home-action-icon {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 13px;
+    font-size: 19px;
+    color: var(--color-lgreen);
+}
+
+.home-action-card span:nth-child(2) {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.home-action-card strong {
+    font-size: 14px;
+}
+
+.home-action-card small {
+    color: #64766b;
+    font-size: 12px;
+}
+
+.home-action-card > i {
+    margin-left: auto;
+    color: var(--color-lgreen);
+}
+
+
+/* Muistutukset */
+
+.home-reminder-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.home-reminder-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.home-reminder-icon {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 13px;
+    background-color: var(--color-mist);
+    color: var(--color-lgreen);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.home-reminder-item strong {
+    display: block;
+    color: var(--color-green);
+    font-size: 14px;
+}
+
+.home-reminder-item p {
+    color: #758078;
+    font-size: 12px;
+    margin: 3px 0 0;
+}
+
+.home-reminder-link {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+
+/* Tulevat tapahtumat */
+
+.home-events {
+    grid-column: 1 / -1;
+}
+
+.home-event-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.home-event-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 13px 15px;
+    background-color: var(--color-mist);
+    border-radius: 15px;
+}
+
+.home-event-date {
+    flex-shrink: 0;
+    width: 52px;
+    height: 55px;
+    background-color: white;
+    border-radius: 13px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-green);
+}
+
+.home-event-date strong {
+    font-size: 21px;
+    line-height: 1;
+}
+
+.home-event-date span {
+    font-size: 10px;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.home-event-info {
+    min-width: 0;
+}
+
+.home-event-info h3 {
+    font-size: 15px;
+    color: var(--color-green);
+    margin: 0 0 5px;
+}
+
+.home-event-info p {
+    font-size: 12px;
+    color: #64766b;
+    margin: 0;
+}
+
+.home-event-animal {
+    margin-left: auto;
+    padding: 6px 13px;
+    border-radius: 50px;
+    background-color: white;
+    color: var(--color-lgreen);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 1000px) {
+
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-side-column {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+    }
+
+    .home-events {
+        grid-column: 1;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .home-container {
+        padding: 0 20px;
+    }
+
+    .home-hero {
+        padding: 28px;
+    }
+
+    .home-hero h1 {
+        font-size: 29px;
+    }
+
+    .home-hero-icon {
+        font-size: 45px;
+        margin-right: 0;
+    }
+
+    .home-side-column {
+        grid-template-columns: 1fr;
+    }
+
+    .home-animal-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .home-container {
+        padding: 0 12px;
+        margin-top: 10px;
+    }
+
+    .home-hero {
+        padding: 24px 20px;
+        border-radius: 20px;
+    }
+
+    .home-hero h1 {
+        font-size: 25px;
+    }
+
+    .home-hero-icon {
+        font-size: 35px;
+    }
+
+    .home-section {
+        padding: 18px;
+    }
+
+    .home-section-heading {
+        align-items: flex-start;
+    }
+
+    .home-section-heading h2 {
         font-size: 20px;
-}
+    }
+
+    .home-text-link {
+        font-size: 11px;
+    }
+
+    .home-animal-grid {
+        gap: 10px;
+    }
+
+    .home-animal-info {
+        padding: 10px;
+    }
+
+    .home-animal-info h3 {
+        font-size: 16px;
+    }
+
+    .home-event-item {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .home-event-animal {
+        padding: 5px 9px;
+        font-size: 11px;
+    }
 }
 
 
-/* PIKAVALIKKO */
+/* PIKAVALIKKO------------------------------------------------------------------------ */
 
 .responsive-container {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     gap: 15px;
-    margin-top: 80px;
+    margin-top: 60px;
     justify-content: center;
 }
 
-.action-card {
+.action-box {
     border-radius: var(--border-radius-box);
     background-color: var(--color-green);
     color: var(--color-white);
-    width: 160px;
-    height: 160px;
-    padding: 20px;
+    width: 200px;
+    padding: 30px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    text-align: center;
 }
 
-.action-card i {
-    color: var(--color-white);
-    font-size: 25px;
+.action-box .lucide-icon {
+    margin-bottom: 5px;
 }
 
-.action-card:hover {
+.action-box:hover {
     background-color: var(--color-lgreen);
     cursor: pointer;
 }
 
 @media (max-width: 800px) {
 
-    .responsive-container {
-        justify-content: center;
-        margin-top: 80px;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-    .action-card {
+    .action-box {
         width: 140px;
         height: 140px;
     }
@@ -331,14 +775,14 @@ h2 {
         margin-top: 60px;
     }
 
-    .action-card {
+    .action-box {
         width: 120px;
         height: 120px;
         text-align: center;
         font-size: 15px;
     }
 
-    .action-card i {
+    .action-box .lucide-icon {
         font-size: 20px;
     }
 }
@@ -497,22 +941,35 @@ h2 {
 }
 
 
-/* FOOTER */
 
-footer {
-    width: 100%;
-    min-height: 100hv;
+/* ---------------------------- ELÄINPROFIILIT ---------------------------- */
+
+.next-page {
     display: flex;
-    justify-content: flex-end;
-    padding-right: 10px;
-    font-size: 14px;
-    padding-top: 50px;
+    justify-content: space-between;
 }
 
+.next-page a {
+    color: var(--color-white);
+}
 
+.left-page, .right-page {
+    background-color: var(--color-green);
+    border-radius: 50%;
+    margin-bottom: 20px;
+    color: var(--color-white);
+    padding: 5px;
+    width: 40px;
+    height: 40px;
+}
 
+@media (max-width: 480px) {
+    .next-page {
+        justify-content: end;
+        gap: 10px;
+    }
+}
 
-/* --------------- ELÄINPROFIILIT --------------- */
 
 /* YLEINEN ASETTELU */
 
@@ -767,8 +1224,6 @@ footer {
 }
 
 
-/* TABLETIT */
-
 @media (max-width: 900px) {
 
     .animal-profile {
@@ -814,8 +1269,8 @@ footer {
     }
 
     .animal-hero-image {
-        height: 280px;
-        min-height: 280px;
+        height: 90%;
+        min-height: 90%;
     }
 
     .animal-hero-info {
@@ -824,6 +1279,7 @@ footer {
 
     .animal-hero-info h1 {
         font-size: 36px;
+        margin-top: -40px;
     }
 
     .animal-subtitle {
