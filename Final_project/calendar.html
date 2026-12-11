@@ -22,11 +22,6 @@
             <span>Etusivu</span>
         </a>
 
-        <a href="diary.html">
-            <i data-lucide="notebook-pen" class="lucide-icon"></i>
-            <span>Päiväkirja</span>
-        </a>
-
         <a href="calendar.html">
             <i data-lucide="calendar-days" class="lucide-icon"></i>
             <span>Kalenteri</span>
@@ -66,11 +61,6 @@
             <span>Etusivu</span>
         </a>
 
-        <a href="diary.html">
-            <i data-lucide="notebook-pen" class="lucide-icon"></i>
-            <span>Päiväkirja</span>
-        </a>
-
         <a href="calendar.html">
             <i data-lucide="calendar-days" class="lucide-icon"></i>
             <span>Kalenteri</span>
@@ -90,12 +80,615 @@
 
     </nav>
 
-    <header>
-        <h2>Kalenteri</h2>
-        <p>Seuraa ja merkitse lemmikkien tapahtumia.</p>
-    </header>
+    <!-- KALENTERI -->
+
+    <main class="main calendar-container">
+
+        <!-- OTSIKKO -->
+
+        <header class="calendar-heading">
+            <div>
+                <h1>Kalenteri</h1>
+                <p>Seuraa ja merkitse eläinten tapahtumia.</p>
+            </div>
+
+            <button class="calendar-add-button"
+                    type="button"
+                    data-bs-toggle="modal"
+                    data-bs-target="#addEventModal">
+                <i class="bi bi-plus-lg"></i>
+                Lisää tapahtuma
+            </button>
+        </header>
+
+        <!-- KALENTERIN PÄÄOSA -->
+
+        <div class="calendar-layout">
+
+            <section class="calendar-main">
+
+                <!-- KALENTERIN TYÖKALURIVI -->
+
+                <div class="calendar-toolbar">
+
+                    <div class="calendar-navigation">
+                        <button class="calendar-nav-button" type="button" aria-label="Edellinen">
+                            <i class="bi bi-chevron-left"></i>
+                        </button>
+
+                        <h2>Joulukuu 2026</h2>
+
+                        <button class="calendar-nav-button" type="button" aria-label="Seuraava">
+                            <i class="bi bi-chevron-right"></i>
+                        </button>
+
+                        <button class="calendar-today-button" type="button">
+                            Tänään
+                        </button>
+                    </div>
+
+                    <div class="calendar-view-switch nav nav-pills" role="tablist">
+
+                        <button class="nav-link active"
+                                id="month-tab"
+                                data-bs-toggle="pill"
+                                data-bs-target="#month-view"
+                                type="button"
+                                role="tab">
+                            Kuukausi
+                        </button>
+
+                        <button class="nav-link"
+                                id="week-tab"
+                                data-bs-toggle="pill"
+                                data-bs-target="#week-view"
+                                type="button"
+                                role="tab">
+                            Viikko
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- ELÄINSUODATTIMET -->
+
+                <div class="calendar-filters">
+
+                    <span class="filter-label">Näytä:</span>
+
+                    <div class="filter-options">
+                        <button class="calendar-filter active" type="button">Kaikki</button>
+                        <button class="calendar-filter" type="button">Alli</button>
+                        <button class="calendar-filter" type="button">Urho</button>
+                        <button class="calendar-filter" type="button">Asta</button>
+                    </div>
+
+                </div>
+
+                <!-- KALENTERINÄKYMÄT -->
+
+                <div class="tab-content">
+
+                    <!-- KUUKAUSINÄKYMÄ -->
+
+                    <div class="tab-pane fade show active"
+                         id="month-view"
+                         role="tabpanel"
+                         aria-labelledby="month-tab">
+
+                        <div class="calendar-grid">
+
+                            <!-- VIIKONPÄIVÄT -->
+
+                            <div class="calendar-weekday">Ma</div>
+                            <div class="calendar-weekday">Ti</div>
+                            <div class="calendar-weekday">Ke</div>
+                            <div class="calendar-weekday">To</div>
+                            <div class="calendar-weekday">Pe</div>
+                            <div class="calendar-weekday">La</div>
+                            <div class="calendar-weekday">Su</div>
+
+                            <!-- TYHJÄT PÄIVÄT -->
+
+                            <div class="calendar-day empty"></div>
+
+                            <!-- 1.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number"
+                                        type="button"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#addEventModal">1</button>
+                            </div>
+
+                            <!-- 2.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">2</button>
+                            </div>
+
+                            <!-- 3.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">3</button>
+                            </div>
+
+                            <!-- 4.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">4</button>
+                            </div>
+
+                            <!-- 5.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">5</button>
+                            </div>
+
+                            <!-- 6.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">6</button>
+                            </div>
+
+                            <!-- 7.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">7</button>
+                            </div>
+
+                            <!-- 8.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">8</button>
+                            </div>
+
+                            <!-- 9.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">9</button>
+                            </div>
+
+                            <!-- 10.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">10</button>
+                            </div>
+
+                            <!-- 11.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">11</button>
+                            </div>
+
+                            <!-- 12.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">12</button>
+                            </div>
+
+                            <!-- 13.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">13</button>
+                            </div>
+
+                            <!-- 14.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">14</button>
+
+                                <button class="calendar-event event-alli"
+                                        type="button"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#eventDetailsModal">
+                                    <strong>Alli</strong>
+                                    <span>Kengitys</span>
+                                </button>
+
+                            </div>
+
+                            <!-- 15.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">15</button>
+                            </div>
+
+                            <!-- 16.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">16</button>
+
+                                <button class="calendar-event event-urho"
+                                        type="button"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#eventDetailsModal">
+                                    <strong>Urho</strong>
+                                    <span>Rokotus</span>
+                                </button>
+                            </div>
+
+                            <!-- 17.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">17</button>
+                            </div>
+
+                            <!-- 18.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">18</button>
+                            </div>
+
+                            <!-- 19.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">19</button>
+                            </div>
+
+                            <!-- 20.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#addEventModal">20</button>
+
+                                <button class="calendar-event event-asta"
+                                        type="button"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#eventDetailsModal">
+                                    <strong>Asta</strong>
+                                    <span>Lääkkeet</span>
+                                </button>
+                            </div>
+
+                            <!-- 21.–31.12. -->
+
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button" data-bs-toggle="modal" data-bs-target="#addEventModal">21</button>
+                            </div>
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button" data-bs-toggle="modal" data-bs-target="#addEventModal">22</button>
+                            </div>
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button" data-bs-toggle="modal" data-bs-target="#addEventModal">23</button>
+                            </div>
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button" data-bs-toggle="modal" data-bs-target="#addEventModal">24</button>
+                            </div>
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button" data-bs-toggle="modal" data-bs-target="#addEventModal">25</button>
+                            </div>
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button" data-bs-toggle="modal" data-bs-target="#addEventModal">26</button>
+                            </div>
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button" data-bs-toggle="modal" data-bs-target="#addEventModal">27</button>
+                            </div>
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button" data-bs-toggle="modal" data-bs-target="#addEventModal">28</button>
+                            </div>
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button" data-bs-toggle="modal" data-bs-target="#addEventModal">29</button>
+                            </div>
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button" data-bs-toggle="modal" data-bs-target="#addEventModal">30</button>
+                            </div>
+                            <div class="calendar-day">
+                                <button class="calendar-day-number" type="button" data-bs-toggle="modal" data-bs-target="#addEventModal">31</button>
+                            </div>
+
+                            <!-- SEURAAVAN KUUKAUDEN TYHJÄT PÄIVÄT -->
+
+                            <div class="calendar-day empty"></div>
+                            <div class="calendar-day empty"></div>
+                            <div class="calendar-day empty"></div>
+
+                        </div>
+                    </div>
+
+                    <!-- VIIKKONÄKYMÄ -->
+
+                    <div class="tab-pane fade"
+                         id="week-view"
+                         role="tabpanel"
+                         aria-labelledby="week-tab">
+
+                        <div class="week-grid">
+
+                            <div class="week-day">
+                                <span class="week-day-name">Ma</span>
+                                <strong>14</strong>
+                                <button class="calendar-event event-alli" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#eventDetailsModal">
+                                    <strong>Alli</strong>
+                                    <span>Kengitys</span>
+                                    <small>10.00</small>
+                                </button>
+                            </div>
+
+                            <div class="week-day">
+                                <span class="week-day-name">Ti</span>
+                                <strong>15</strong>
+                            </div>
+
+                            <div class="week-day">
+                                <span class="week-day-name">Ke</span>
+                                <strong>16</strong>
+                                <button class="calendar-event event-urho" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#eventDetailsModal">
+                                    <strong>Urho</strong>
+                                    <span>Rokotus</span>
+                                    <small>14.00</small>
+                                </button>
+                            </div>
+
+                            <div class="week-day">
+                                <span class="week-day-name">To</span>
+                                <strong>17</strong>
+                            </div>
+
+                            <div class="week-day">
+                                <span class="week-day-name">Pe</span>
+                                <strong>18</strong>
+                            </div>
+
+                            <div class="week-day">
+                                <span class="week-day-name">La</span>
+                                <strong>19</strong>
+                            </div>
+
+                            <div class="week-day">
+                                <span class="week-day-name">Su</span>
+                                <strong>20</strong>
+                                <button class="calendar-event event-asta" type="button"
+                                        data-bs-toggle="modal" data-bs-target="#eventDetailsModal">
+                                    <strong>Asta</strong>
+                                    <span>Lääkkeet</span>
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- KALENTERIN SIVUPALKKI -->
+
+            <aside class="calendar-sidebar">
+
+                <section class="calendar-side-card">
+
+                    <h3>Kuukauden yhteenveto</h3>
+
+                    <div class="calendar-stat">
+                        <strong>12</strong>
+                        <span>Tapahtumaa yhteensä</span>
+                    </div>
+
+                    <div class="calendar-animal-stats">
+                        <div>
+                            <span>Alli</span>
+                            <strong>5</strong>
+                        </div>
+                        <div>
+                            <span>Urho</span>
+                            <strong>4</strong>
+                        </div>
+                        <div>
+                            <span>Asta</span>
+                            <strong>3</strong>
+                        </div>
+                    </div>
+
+                </section>
+
+                <section class="calendar-side-card">
+
+                    <h3>Tapahtumaluokat</h3>
+
+                    <ul class="calendar-category-list">
+                        <li>
+                            <i class="bi bi-heart-pulse"></i>
+                            <span>Terveys ja eläinlääkäri</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-stars"></i>
+                            <span>Hoito ja hyvinvointi</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-activity"></i>
+                            <span>Liikunta ja harrastukset</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-calendar-check"></i>
+                            <span>Muut tapahtumat</span>
+                        </li>
+                    </ul>
+
+                </section>
+
+            </aside>
+
+        </div>
+
+    </main>
 
 
+    <!-- TAPAHTUMAN LISÄTIEDOT -->
+
+    <div class="modal fade" id="eventDetailsModal" tabindex="-1"
+         aria-labelledby="eventDetailsTitle" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content calendar-modal">
+
+                <div class="modal-header">
+                    <div>
+                        <span class="modal-subtitle">14.12.2026 · 10.00</span>
+                        <h2 class="modal-title" id="eventDetailsTitle">Kengitys</h2>
+                    </div>
+
+                    <button type="button" class="btn-close"
+                            data-bs-dismiss="modal" aria-label="Sulje"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="modal-detail">
+                        <i class="bi bi-heart"></i>
+                        <div>
+                            <span>Eläin</span>
+                            <strong>Alli</strong>
+                        </div>
+                    </div>
+
+                    <div class="modal-detail">
+                        <i class="bi bi-geo-alt"></i>
+                        <div>
+                            <span>Paikka</span>
+                            <strong>Talli</strong>
+                        </div>
+                    </div>
+
+                    <div class="modal-detail">
+                        <i class="bi bi-tag"></i>
+                        <div>
+                            <span>Tapahtumaluokka</span>
+                            <strong>Hoito ja hyvinvointi</strong>
+                        </div>
+                    </div>
+
+                    <div class="modal-notes">
+                        <strong>Lisätiedot</strong>
+                        <p>Esimerkkitapahtuma. Tähän voidaan lisätä tarkempia tietoja.</p>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="calendar-cancel-button"
+                            data-bs-dismiss="modal">Sulje</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- UUDEN TAPAHTUMAN LISÄÄMINEN -->
+
+    <div class="modal fade" id="addEventModal" tabindex="-1"
+         aria-labelledby="addEventTitle" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content calendar-modal">
+
+                <div class="modal-header">
+                    <div>
+                        <span class="modal-subtitle">Uusi merkintä</span>
+                        <h2 class="modal-title" id="addEventTitle">Lisää tapahtuma</h2>
+                    </div>
+
+                    <button type="button" class="btn-close"
+                            data-bs-dismiss="modal" aria-label="Sulje"></button>
+                </div>
+
+                <form>
+
+                    <div class="modal-body">
+
+                        <div class="calendar-form-group">
+                            <label for="event-animal">Eläin</label>
+                            <select class="form-select" id="event-animal">
+                                <option selected disabled>Valitse eläin</option>
+                                <option>Alli</option>
+                                <option>Urho</option>
+                                <option>Asta</option>
+                            </select>
+                        </div>
+
+                        <div class="calendar-form-group">
+                            <label for="event-name">Tapahtuman nimi</label>
+                            <input type="text" class="form-control"
+                                   id="event-name" placeholder="Esim. Eläinlääkäri">
+                        </div>
+
+                        <div class="calendar-form-row">
+
+                            <div class="calendar-form-group">
+                                <label for="event-date">Päivämäärä</label>
+                                <input type="date" class="form-control" id="event-date">
+                            </div>
+
+                            <div class="calendar-form-group">
+                                <label for="event-time">Kellonaika</label>
+                                <input type="time" class="form-control" id="event-time">
+                            </div>
+
+                        </div>
+
+                        <div class="calendar-form-group">
+                            <label for="event-category">Tapahtumaluokka</label>
+                            <select class="form-select" id="event-category">
+                                <option>Valitse luokka</option>
+                                <option>Terveys ja eläinlääkäri</option>
+                                <option>Hoito ja hyvinvointi</option>
+                                <option>Liikunta ja harrastukset</option>
+                                <option>Muut tapahtumat</option>
+                            </select>
+                        </div>
+
+                        <div class="calendar-form-group">
+                            <label for="event-location">Paikka</label>
+                            <input type="text" class="form-control"
+                                   id="event-location" placeholder="Tapahtuman paikka">
+                        </div>
+
+                        <div class="calendar-form-group">
+                            <label for="event-notes">Lisätiedot</label>
+                            <textarea class="form-control" id="event-notes"
+                                      rows="3" placeholder="Kirjoita lisätietoja..."></textarea>
+                        </div>
+
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="calendar-cancel-button"
+                                data-bs-dismiss="modal">Peruuta</button>
+
+                        <button type="button" class="calendar-add-button">
+                            Lisää tapahtuma
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+    </div>
 
     <footer>
         <p>Copyright 2026 Otusto</p>

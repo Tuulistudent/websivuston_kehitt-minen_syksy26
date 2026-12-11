@@ -22,11 +22,6 @@
             <span>Etusivu</span>
         </a>
 
-        <a href="diary.html">
-            <i data-lucide="notebook-pen" class="lucide-icon"></i>
-            <span>Päiväkirja</span>
-        </a>
-
         <a href="calendar.html">
             <i data-lucide="calendar-days" class="lucide-icon"></i>
             <span>Kalenteri</span>
@@ -66,11 +61,6 @@
             <span>Etusivu</span>
         </a>
 
-        <a href="diary.html">
-            <i data-lucide="notebook-pen" class="lucide-icon"></i>
-            <span>Päiväkirja</span>
-        </a>
-
         <a href="calendar.html">
             <i data-lucide="calendar-days" class="lucide-icon"></i>
             <span>Kalenteri</span>
@@ -88,10 +78,7 @@
             </ul>
         </div>
 
-    </nav>
-
-
-    <!-- Testi ------------------------------------------------------------------------------->
+    </nav>  
 
 
 <main class="home-container">
@@ -101,7 +88,7 @@
         <div>
             <img src="/Final_project/images/logovaalea.png" alt="Logo" class="title-logo">
             <h1>Tervetuloa Otustoon!</h1>
-            <p>Kaikki tärkeä lemmikkiesi arjesta yhdessä paikassa.</p>
+            <p>Kaikki tärkeä lemmikkiesi arjesta yhdessä paikassa</p>
         </div>
     </section>
 
@@ -110,7 +97,7 @@
     <div class="home-grid">
 
         <!-- Lemmikkini -->
-        <section class="home-section home-animals">
+        <section class="home-section">
             
         <h2>Lemmikkini</h2>
 
@@ -118,16 +105,23 @@
 
                 <a href="alli.html" class="home-animal-card">
                     <img src="images/alli.jpg" alt="Alli">
+                    <div class="home-animal-title">
+                        <h3>Alli</h3>
+                    </div>
                 </a>
 
                 <a href="asta.html" class="home-animal-card">
                     <img src="images/asta.jpg" alt="Asta">
+                    <div class="home-animal-title">
+                        <h3>Asta</h3>
+                    </div>
                 </a>
 
                 <a href="urho.html" class="home-animal-card">
                     <img src="images/urho.jpg" alt="Urho">
-                    <h3>Urho</h3>
-                    <i class="bi bi-arrow-up-right home-card-arrow"></i>
+                    <div class="home-animal-title">
+                        <h3>Urho</h3>
+                    </div>
                 </a>
 
             </div>
@@ -137,16 +131,12 @@
         <!-- Oikean palstan sisällöt -->
         <div class="home-side-column">
 
-            <!-- Pikatoiminnot -->
-            <section class="home-section home-actions">
-                <div>
-                    <div>
-                        <h2>Pikavalikko</h2>
-                    </div>
-                </div>
+            <!-- Pikavalikko -->
+            <section class="home-section">
+                <h2>Pikavalikko</h2>
 
                 <div class="home-action-list">
-                    <a href="paivakirja.html" class="home-action-card">
+                    <a href="#" class="home-action-card">
                         <span class="home-action-icon">
                             <i class="bi bi-journal-plus"></i>
                         </span>
@@ -157,7 +147,7 @@
                         <i class="bi bi-chevron-right"></i>
                     </a>
 
-                    <a href="kalenteri.html" class="home-action-card">
+                    <a href="#" class="home-action-card">
                         <span class="home-action-icon">
                             <i class="bi bi-calendar-plus"></i>
                         </span>
@@ -168,55 +158,66 @@
                         <i class="bi bi-chevron-right"></i>
                     </a>
                 </div>
+
             </section>
 
 
             <!-- Muistutukset -->
-            <section class="home-section home-reminders">
-                <div>
-                    <div>
-                        <h2>Muistutukset</h2>
-                    </div>
-                    <i class="bi bi-bell home-heading-icon"></i>
+            <section class="home-section">
+                
+                <div class="home-reminder-heading">
+                    <h2>Muistutukset</h2>
+                    <i data-lucide="bell" class="lucide-icon"></i>
                 </div>
 
                 <div class="home-reminder-list">
 
                     <div class="home-reminder-item">
-                        <span class="home-reminder-icon">
-                            <i class="bi bi-capsule"></i>
-                        </span>
-                        <div>
-                            <strong>Urhon loishäätö</strong>
-                            <p>12.12.2026</p>
+                        <input type="checkbox" id="checkbox-1" class="checkbox">
+                            <label for="checkbox-1" class="checkbox-label"></label>
+                        <div class="home-reminder-content">
+                            <strong>Harjaa</strong>
+                            <p><i class="bi bi-clock"></i> Tänään</p>
+                        </div>
+                        <div class="home-reminder-animals">
+                            <span class="home-reminder-animal">Asta</span>
+                            <span class="home-reminder-animal">Urho</span>
                         </div>
                     </div>
 
                     <div class="home-reminder-item">
-                        <span class="home-reminder-icon">
-                            <i class="bi bi-bag-heart"></i>
-                        </span>
-                        <div>
-                            <strong>Osta rehuja</strong>
-                            <p>Ennen viikonloppua</p>
+                        <input type="checkbox" id="checkbox-2" class="checkbox">
+                            <label for="checkbox-2" class="checkbox-label"></label>
+                        <div class="home-reminder-content">
+                            <strong>Leikkaa kynnet</strong>
+                            <p><i class="bi bi-clock"></i> Viikonloppuna</p>
+                        </div>
+                        <div class="home-reminder-animals">
+                            <span class="home-reminder-animal">Asta</span>
                         </div>
                     </div>
 
                     <div class="home-reminder-item">
-                        <span class="home-reminder-icon">
-                            <i class="bi bi-calendar-check"></i>
-                        </span>
+                        <input type="checkbox" id="checkbox-3" class="checkbox">
+                            <label for="checkbox-3" class="checkbox-label"></label>
+                        <div class="home-reminder-content">
+                            <strong>Raspaus ja rokotus</strong>
+                            <p><i class="bi bi-clock"></i> 23.03. mennessä - varaa 03 alussa</p>
+                        </div>
+                        <div class="home-reminder-animals">
+                            <span class="home-reminder-animal">Alli</span>
+                        </div>
+                    </div>
+
+                    <div class="add-home-reminder-item">
                         <div>
-                            <strong>Varaa Astan trimmaus</strong>
-                            <p>Ei vielä varattu</p>
+                            <i data-lucide="bell-plus" class="lucide-icon"></i>
+                            <span>Lisää muistutus</span>
                         </div>
                     </div>
 
                 </div>
 
-                <a href="kalenteri.html" class="home-text-link home-reminder-link">
-                    Kaikki muistutukset <i class="bi bi-arrow-right"></i>
-                </a>
             </section>
 
         </div>
@@ -224,39 +225,49 @@
 
         <!-- Tulevat tapahtumat -->
         <section class="home-section home-events">
-            <div>
-                <div>
-                    <h2>Tulevat tapahtumat</h2>
-                </div>
-                <a href="kalenteri.html" class="home-text-link">
+            <div class="home-event-heading">
+                <h2>Tulevat tapahtumat</h2>
+                <a href="calendar.html">
                     Avaa kalenteri <i class="bi bi-arrow-right"></i>
                 </a>
             </div>
 
             <div class="home-event-list">
 
-                <div class="home-event-item">
-                    <div class="home-event-date">
-                        <strong>10</strong>
+                <div class="home-event-item-today">
+                    <div class="home-event-date-today">
+                        <strong>14</strong>
                         <span>JOULU</span>
                     </div>
-                    <div class="home-event-info">
-                        <h3>Astan eläinlääkärikäynti</h3>
+                    <div class="home-event-info-today">
+                        <strong>Eläinlääkärikäynti</strong>
                         <p><i class="bi bi-clock"></i> 11.00</p>
                     </div>
-                    <span class="home-event-animal">Asta</span>
+                    <span class="home-event-animal-today">Asta</span>
                 </div>
 
                 <div class="home-event-item">
                     <div class="home-event-date">
-                        <strong>12</strong>
+                        <strong>16</strong>
                         <span>JOULU</span>
                     </div>
                     <div class="home-event-info">
-                        <h3>Urhon loishäätö</h3>
+                        <strong>Pentutreffit</strong>
                         <p><i class="bi bi-clock"></i> Koko päivä</p>
                     </div>
                     <span class="home-event-animal">Urho</span>
+                </div>
+
+                <div class="home-event-item">
+                    <div class="home-event-date">
+                        <strong>21</strong>
+                        <span>JOULU</span>
+                    </div>
+                    <div class="home-event-info">
+                        <strong>Kengitys</strong>
+                        <p><i class="bi bi-clock"></i> 13.30</p>
+                    </div>
+                    <span class="home-event-animal">Alli</span>
                 </div>
 
             </div>
@@ -265,69 +276,6 @@
     </div>
 </main>
 
-<!-- Teseti ------------------------------------------------------------------------------->
-
-    <main>
-
-<!-- PIKAVALIKKO -->
-
-        <section>
-            <div class="responsive-container">
-                <div class="action-box" href="diary.html">
-                    <i data-lucide="notebook-pen" class="lucide-icon"></i>
-                    <span>Lisää merkintä</span>
-                </div>
-                <div class="action-box" href="calendar.html">
-                    <i data-lucide="calendar-plus" class="lucide-icon"></i>
-                    <span>Lisää tapahtuma</span>
-                </div>
-            </div>
-        </section>
-
-<!-- ELÄINVALIKKO -->
-
-        <section class="animals-section">
-            <h3> Eläimeni</h3>
-            <div class="animals-container">
-                <a href="alli.html" class="animal-button">
-                    <img src="images/alli.jpg" alt="Alli">
-                </a>
-                <a href="asta.html" class="animal-button">
-                    <img src="images/asta.jpg" alt="Asta">
-                </a>
-                <a href="urho.html " class="animal-button">
-                    <img src="images/urho.jpg" alt="Urho">
-                </a>
-            </div>
-        </section>
-
-<!-- TULEVAT TAPAHTUMAT -->
-
-        <section>
-            <div class="calendar-box">
-                <h3>Tulevat tapahtumat</h3>
-                <div class="flex-container">
-                    <div class="box">
-                        <p>pvm</p>
-                        <p>kuka - mitä</p>
-                        <p>aika</p>
-                    </div>
-                    <div class="box">
-                        <p>pvm</p>
-                        <p>kuka - mitä</p>
-                        <p>aika</p>
-                    </div>
-                    <div class="box">
-                        <strong>10.12.</strong>
-                        <p class="mb-0">Asta - kontrollikäynti</p>
-                        <small>11.00</small>
-                    </div>
-                    <a href="calendar.html">
-                        Siirry kalenteriin </a>
-                </div>
-            </div>
-        </section>
-    </main>
 
 <!-- FOOTER -->
 

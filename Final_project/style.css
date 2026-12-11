@@ -1,15 +1,20 @@
 :root {
+    --color-primary: #536B50;
+    --color-secondary: #87977B;
+    --color-light: #DCE5D5;
+    --color-background: #F7F4EC;
+    --color-accent: #B98289;
+    --color-accent-light: #F2E4E6;
+    --color-card: #FDFCF8;
+    --color-text: #41483F;
+
     --color-green: #244B3B;
     --color-lgreen: #49735C;
     --color-white: #F5F6F2;
     --color-mist: #E7EDE7;
-    --color-sand: #D8B98A;
-
-    --border-radius-button: 50px;
-    --border-radius-box: 30px;
 }
-
-
+/*mikä primary: #536B50, #5D784D, #244B3B
+ teksti? #758078 #64766b #555 #777 */
 
 @media (min-width: 480px) {
 
@@ -40,7 +45,7 @@ footer {
 
 body {
     margin-left: 90px;
-    background-color: var(--color-white);
+    background-color: var(--color-background);
     transition: 0.5s ease;
 }
 
@@ -69,7 +74,7 @@ footer {
 .lucide-icon {
     width: 27px;
     height: 27px;
-    stroke-width: 1.6;
+    stroke-width: 1.4;
     vertical-align: middle;
     flex-shrink: 0;
 }
@@ -84,7 +89,7 @@ footer {
     left: 0;
     width: 70px;
     height: 100vh;
-    background-color: var(--color-green);
+    background-color: var(--color-primary);
     padding: 20px 10px;
     display: flex;
     flex-direction: column;
@@ -104,19 +109,18 @@ footer {
     gap: 18px;
     min-height: 45px;
     padding: 10px;
-    color: var(--color-white);
+    color: var(--color-background);
     text-decoration: none;
     white-space: nowrap;
-    border-radius: var(--border-radius-button);
+    border-radius: 50px;
 }
 
 .sidebar a:hover {
-    background-color: var(--color-lgreen);
+    background-color: var(--color-secondary);
 }
 
-.sidebar i {
-    font-size: 22px;
-    min-width: 25px;
+.sidebar .lucide-icon {
+    margin: 5px 0 0 0;
     text-align: center;
 }
 
@@ -150,7 +154,7 @@ footer {
     gap: 18px;
     min-height: 45px;
     padding: 10px;
-    color: var(--color-white);
+    color: var(--color-background);
     cursor: default;
 }
 
@@ -186,9 +190,9 @@ footer {
         left: 15px;
         width: 50px;
         height: 50px;
-        border-radius: var(--border-radius-button);
-        background-color: var(--color-green);
-        color: var(--color-white);
+        border-radius: 50px;
+        background-color: var(--color-primary);
+        color: var(--color-background);
         font-size: 24px;
         align-items: center;
         justify-content: center;
@@ -203,7 +207,7 @@ footer {
         left: -160px;
         width: 160px;
         height: 100vh;
-        background-color: var(--color-green);
+        background-color: var(--color-primary);
         padding: 20px;
         gap: 10px;
         transition: left 0.3s ease;
@@ -231,7 +235,7 @@ footer {
         align-items: center;
         gap: 15px;
         padding: 12px 10px;
-        color: var(--color-white);
+        color: var(--color-background);
         text-decoration: none;
         white-space: nowrap;
     }
@@ -245,7 +249,7 @@ footer {
     .close-button {
         display: block;
         text-align: right;
-        color: var(--color-white);
+        color: var(--color-background);
         font-size: 22px;
         margin-bottom: 15px;
     }
@@ -257,7 +261,7 @@ footer {
         align-items: center;
         gap: 15px;
         padding: 12px 10px;
-        color: var(--color-white);
+        color: var(--color-background);
         text-decoration: none;
         white-space: nowrap;
     }
@@ -282,10 +286,6 @@ footer {
 /* ---------------------------- ETUSIVU ---------------------------- */
 
 
-
-/* OVERVIEW--------------------------------------------------------------------------- */
-
-
 .home-container {
     max-width: 1500px;
     margin: 20px auto;
@@ -296,18 +296,12 @@ footer {
 /* Tervetuloalue */
 
 .home-welcome {
-    background-color: var(--color-green);
-    color: var(--color-white);
-    border-radius: var(--border-radius-box);
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    border-radius: 30px;
     padding: 45px;
     margin-bottom: 50px;
     text-align: center;
-    
-    @media (max-width: 480px) {
-        padding: 40px;
-        margin: -10px -12px 25px -12px;
-        border-radius: 0 0 30px 30px;
-    }
 }
 
 .home-welcome h1 {
@@ -318,10 +312,6 @@ footer {
 .home-welcome p {
     margin: 0;
     opacity: 0.85;
-    
-    @media (max-width: 480px) {
-        padding: 0px 10px 0px 10px;
-    }
 }
 
 .title-logo {
@@ -346,8 +336,8 @@ footer {
 }
 
 .home-section {
-    background-color: var(--color-mist);
-    border: 1px solid var(--color-mist);
+    background-color: var(--color-card);
+    border: 1px solid var(--color-light);
     border-radius: 30px;
     padding: 25px;
     min-width: 0;
@@ -359,32 +349,13 @@ footer {
     gap: 20px;
 }
 
-
 /* Osioiden otsikot */
 
 .home-section h2 {
-    color: var(--color-green);
+    color: var(--color-primary);
     font-size: 23px;
     margin-bottom: 22px;
 }
-
-.home-text-link {
-    color: var(--color-lgreen);
-    font-size: 13px;
-    font-weight: 600;
-    text-decoration: none;
-    white-space: nowrap;
-}
-
-.home-text-link:hover {
-    color: var(--color-green);
-}
-
-.home-heading-icon {
-    color: var(--color-lgreen);
-    font-size: 22px;
-}
-
 
 /* Eläinkortit */
 
@@ -397,17 +368,10 @@ footer {
 .home-animal-card {
     position: relative;
     display: block;
-    color: var(--color-green);
     text-decoration: none;
-    background-color: var(--color-mist);
-    border-radius: 18px;
+    border-radius: 30px;
     overflow: hidden;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.home-animal-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 6px 16px rgba(36, 75, 59, 0.12);
 }
 
 .home-animal-card img {
@@ -415,30 +379,31 @@ footer {
     aspect-ratio: 1 / 1;
     object-fit: cover;
     display: block;
+    border-radius: 30px;
 }
 
-.home-animal-card h3 {
-    padding: 13px 15px;
-    font-size: 18px;
-    font-weight: 600;
-    margin: 0 0 5px;
-}
-
-.home-card-arrow {
+.home-animal-title {
     position: absolute;
-    top: 10px;
-    right: 10px;
-    background-color: rgba(245, 246, 242, 0.9);
-    border-radius: 50%;
-    width: 30px;
-    height: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-secondary);
+    color: var(--color-card);
+    padding: 10px 0 5px 0;
+}
+
+.home-animal-title h3 {
+    font-size: 17px;
+    text-align: center;
+}
+
+.home-animal-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(36, 75, 59, 0.25);
 }
 
 
-/* Pikatoiminnot */
+/* Pikavalikko */
 
 .home-action-list {
     display: flex;
@@ -451,15 +416,21 @@ footer {
     align-items: center;
     gap: 13px;
     padding: 13px;
-    border-radius: 15px;
-    background-color: var(--color-mist);
-    color: var(--color-green);
+    border-radius: 20px;
+    background-color: var(--color-light);
+    color: var(--color-primary);
     text-decoration: none;
-    transition: background-color 0.2s ease;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .home-action-card:hover {
-    background-color: #dce5dc;
+    background-color: var(--color-accent-light);
+    color: var(--color-accent);
+}
+
+.home-action-card:hover .home-action-icon,
+.home-action-card:hover > i {
+    color: var(--color-accent);   
 }
 
 .home-action-icon {
@@ -469,10 +440,9 @@ footer {
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: white;
     border-radius: 13px;
     font-size: 19px;
-    color: var(--color-lgreen);
+    color: var(--color-primary);
 }
 
 .home-action-card span:nth-child(2) {
@@ -486,17 +456,78 @@ footer {
 }
 
 .home-action-card small {
-    color: #64766b;
+    opacity: 0.85; /*------------------------------------------------------------------------------------------------*/
     font-size: 12px;
 }
 
 .home-action-card > i {
     margin-left: auto;
-    color: var(--color-lgreen);
+    color: var(--color-secondary);
 }
 
 
 /* Muistutukset */
+
+.home-reminder-heading {
+    display: flex;
+    justify-content: space-between;
+    color: var(--color-primary);
+}
+
+/* Piilotetaan selaimen oletus-checkbox */
+
+.checkbox {
+    display: none;
+}
+
+/* Itse muotoiltu checkbox */
+
+.checkbox-label {
+    width: 20px;
+    height: 20px;
+    border: 1px solid var(--color-secondary);
+    border-radius: 8px;
+    background-color: var(--color-card);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+}
+
+/* Valintamerkki */
+
+.checkbox-label::after {
+    content: "✓";
+    color: var(--color-card);
+    font-size: 14px;
+    font-weight: bold;
+    opacity: 0;
+}
+
+/* Kun checkbox on valittu */
+
+.checkbox:checked + .checkbox-label {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+}
+
+.checkbox:checked + .checkbox-label::after {
+    opacity: 1;
+}
+
+/* Haalistetaan sisältö, kun muistutus on tehty */
+
+.checkbox:checked ~ .home-reminder-content,
+.checkbox:checked ~ .home-reminder-animals, 
+.checkbox:checked ~ .home-reminder-content strong {
+    color: var(--color-accent);
+    opacity: 0.5;
+}
+
+.checkbox:checked + .checkbox-label {
+    opacity: 0.4;
+}
 
 .home-reminder-list {
     display: flex;
@@ -510,34 +541,53 @@ footer {
     gap: 13px;
 }
 
-.home-reminder-icon {
-    flex-shrink: 0;
-    width: 40px;
-    height: 40px;
-    border-radius: 13px;
-    background-color: var(--color-mist);
-    color: var(--color-lgreen);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
-}
-
-.home-reminder-item strong {
+.home-reminder-content strong {
     display: block;
-    color: var(--color-green);
+    color: var(--color-primary);
     font-size: 14px;
 }
 
-.home-reminder-item p {
-    color: #758078;
+.home-reminder-content p {
+    opacity: 0.85; /*------------------------------------------------------------------------------------------------*/
     font-size: 12px;
     margin: 3px 0 0;
 }
 
-.home-reminder-link {
-    display: inline-block;
-    margin-top: 20px;
+.add-home-reminder-item {
+    color: var(--color-primary);
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.add-home-reminder-item .lucide-icon {
+    width: 25px;
+    margin-right: 5px;
+}
+
+.add-home-reminder-item:hover {
+    color: var(--color-accent);
+}
+
+.home-reminder-animals {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-left: auto;
+}
+
+.home-reminder-animal {
+    margin-left: auto;
+    padding: 5px 10px;
+    border-radius: 50px;
+    background-color: var(--color-background);
+    color: var(--color-accent);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
 }
 
 
@@ -545,6 +595,23 @@ footer {
 
 .home-events {
     grid-column: 1 / -1;
+}
+
+.home-event-heading {
+    display: flex;
+    justify-content: space-between;
+}
+
+.home-event-heading a {
+    color: var(--color-primary);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.home-event-heading a:hover {
+    color: var(--color-accent);
 }
 
 .home-event-list {
@@ -556,67 +623,105 @@ footer {
 .home-event-item {
     display: flex;
     align-items: center;
-    gap: 18px;
+    gap: 20px;
     padding: 13px 15px;
-    background-color: var(--color-mist);
-    border-radius: 15px;
+    background-color: var(--color-light);
+    border-radius: 30px;
+}
+
+.home-event-item-today {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 13px 15px;
+    background-color: var(--color-accent-light);
+    border-radius: 30px;
 }
 
 .home-event-date {
     flex-shrink: 0;
     width: 52px;
     height: 55px;
-    background-color: white;
-    border-radius: 13px;
+    background-color: var(--color-card);
+    border-radius: 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    color: var(--color-green);
+    color: var(--color-primary);
 }
 
-.home-event-date strong {
+.home-event-date-today {
+    flex-shrink: 0;
+    width: 52px;
+    height: 55px;
+    background-color: var(--color-card);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-accent);
+}
+
+.home-event-date strong,
+.home-event-date-today strong {
     font-size: 21px;
     line-height: 1;
 }
 
-.home-event-date span {
+.home-event-date span,
+.home-event-date-today span {
     font-size: 10px;
     font-weight: 600;
     margin-top: 4px;
 }
 
-.home-event-info {
+.home-event-info,
+.home-event-info-today {
     min-width: 0;
 }
 
-.home-event-info h3 {
+.home-event-info strong {
     font-size: 15px;
-    color: var(--color-green);
+    color: var(--color-primary);
     margin: 0 0 5px;
 }
 
-.home-event-info p {
+.home-event-info-today strong {
+    font-size: 15px;
+    color: var(--color-accent);
+    margin: 0 0 5px;
+}
+
+.home-event-info p,
+.home-event-info-today p {
     font-size: 12px;
-    color: #64766b;
+    opacity: 0.85;;
     margin: 0;
 }
 
 .home-event-animal {
     margin-left: auto;
-    padding: 6px 13px;
+    padding: 5px 10px;
     border-radius: 50px;
-    background-color: white;
-    color: var(--color-lgreen);
+    background-color: var(--color-card);
+    color: var(--color-primary);
     font-size: 12px;
     font-weight: 600;
     white-space: nowrap;
 }
 
-
-/* ==============================
-   RESPONSIVE
-============================== */
+.home-event-animal-today {
+    margin-left: auto;
+    padding: 5px 10px;
+    border-radius: 50px;
+    background-color: var(--color-card);
+    color: var(--color-accent);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
 
 @media (max-width: 1000px) {
 
@@ -642,17 +747,12 @@ footer {
         padding: 0 20px;
     }
 
-    .home-hero {
+    .home-welcome {
         padding: 28px;
     }
 
-    .home-hero h1 {
+    .home-welcome h1 {
         font-size: 29px;
-    }
-
-    .home-hero-icon {
-        font-size: 45px;
-        margin-right: 0;
     }
 
     .home-side-column {
@@ -672,29 +772,21 @@ footer {
         margin-top: 10px;
     }
 
-    .home-hero {
-        padding: 24px 20px;
-        border-radius: 20px;
+    .home-welcome {
+        padding: 35px;
+        margin: -10px -12px 20px -12px;
+        border-radius: 0 0 30px 30px;
     }
 
-    .home-hero h1 {
+    .home-welcome h1 {
         font-size: 25px;
     }
-
-    .home-hero-icon {
-        font-size: 35px;
+    .home-welcome p {
+        padding: 0px 10px 0px 10px;
     }
 
     .home-section {
         padding: 18px;
-    }
-
-    .home-section-heading {
-        align-items: flex-start;
-    }
-
-    .home-section-heading h2 {
-        font-size: 20px;
     }
 
     .home-text-link {
@@ -709,7 +801,7 @@ footer {
         padding: 10px;
     }
 
-    .home-animal-info h3 {
+    .home-animal-info strong {
         font-size: 16px;
     }
 
@@ -725,220 +817,758 @@ footer {
 }
 
 
-/* PIKAVALIKKO------------------------------------------------------------------------ */
 
-.responsive-container {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-top: 60px;
-    justify-content: center;
+
+/* ---------------------------- KALENTERI ---------------------------- */
+
+/* YLEINEN ASETTELU */
+
+.calendar-container {
+    width: 100%;
+    max-width: 1650px;
+    margin: 30px auto;
+    padding: 0 30px;
 }
 
-.action-box {
-    border-radius: var(--border-radius-box);
-    background-color: var(--color-green);
-    color: var(--color-white);
-    width: 200px;
-    padding: 30px;
+.calendar-heading {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    text-align: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
 }
 
-.action-box .lucide-icon {
+.calendar-heading h1 {
+    color: var(--color-primary);
+    font-size: 30px;
     margin-bottom: 5px;
 }
 
-.action-box:hover {
-    background-color: var(--color-lgreen);
+.calendar-heading p {
+    color: var(--color-text);
+    margin: 0;
+}
+
+
+/* PAINIKKEET */
+
+.calendar-add-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 15px;
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.calendar-add-button:hover {
+    background-color: var(--color-secondary);
+}
+
+.calendar-cancel-button {
+    padding: 10px 18px;
+    border: 1px solid var(--color-light);
+    border-radius: 12px;
+    background-color: var(--color-background);
+    color: var(--color-primary);
+}
+
+.calendar-cancel-button:hover {
+    background-color: var(--color-light);
+}
+
+.calendar-nav-button,
+.calendar-today-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--color-light);
+    border-radius: 12px;
+    background-color: var(--color-card);
+    color: var(--color-primary);
+    padding: 9px 12px;
+    transition: 0.2s ease;
+}
+
+.calendar-nav-button:hover,
+.calendar-today-button:hover {
+    background-color: var(--color-light);
+}
+
+.calendar-today-button {
+    font-size: 13px;
+    margin-left: 8px;
+}
+
+
+/* KALENTERIN PÄÄRUUDUKKO */
+
+.calendar-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 20px;
+    align-items: start;
+}
+
+.calendar-main {
+    min-width: 0;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-light);
+    border-radius: 25px;
+    padding: 22px;
+}
+
+
+/* KALENTERIN YLÄRIVI */
+
+.calendar-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.calendar-navigation {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.calendar-navigation h2 {
+    color: var(--color-primary);
+    font-size: 21px;
+    margin: 0 5px;
+    min-width: 145px;
+    text-align: center;
+}
+
+.calendar-view-switch {
+    background-color: var(--color-background);
+    border-radius: 12px;
+    padding: 4px;
+    gap: 3px;
+}
+
+.calendar-view-switch .nav-link {
+    color: var(--color-primary);
+    font-size: 13px;
+    padding: 8px 13px;
+    border-radius: 9px;
+}
+
+.calendar-view-switch .nav-link.active {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+
+/* ELÄINSUODATTIMET */
+
+.calendar-filters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px 0;
+    margin-bottom: 10px;
+    border-top: 1px solid var(--color-light);
+    border-bottom: 1px solid var(--color-light);
+}
+
+.filter-label {
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.filter-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.calendar-filter {
+    padding: 6px 15px;
+    border: 1px solid var(--color-light);
+    border-radius: 50px;
+    background-color: var(--color-card);
+    color: var(--color-primary);
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.calendar-filter:hover {
+    background-color: var(--color-light);
+}
+
+.calendar-filter.active {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+
+/* KUUKAUSINÄKYMÄ */
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    border-top: 1px solid var(--color-light);
+    border-left: 1px solid var(--color-light);
+}
+
+.calendar-weekday {
+    padding: 12px 5px;
+    text-align: center;
+    color: var(--color-primary);
+    font-size: 13px;
+    font-weight: 600;
+    border-right: 1px solid var(--color-light);
+    border-bottom: 1px solid var(--color-light);
+}
+
+.calendar-day {
+    min-width: 0;
+    min-height: 120px;
+    padding: 8px;
+    background-color: var(--color-card);
+    border-right: 1px solid var(--color-light);
+    border-bottom: 1px solid var(--color-light);
+    transition: background-color 0.2s ease;
+}
+
+.calendar-day:not(.empty):hover {
+    background-color: var(--color-background);
+}
+
+.calendar-day.empty {
+    background-color: var(--color-background);
+    opacity: 0.5;
+}
+
+.calendar-day-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 29px;
+    height: 29px;
+    border: none;
+    border-radius: 50%;
+    background-color: transparent;
+    color: var(--color-text);
+    font-size: 13px;
+    margin-bottom: 5px;
+    transition: 0.2s ease;
+}
+
+.calendar-day-number:hover {
+    background-color: var(--color-light);
+    color: var(--color-primary);
+}
+
+
+/* TAPAHTUMAMERKINNÄT */
+
+.calendar-event {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    text-align: left;
+    padding: 6px 8px;
+    margin-top: 5px;
+    border: none;
+    border-left: 3px solid;
+    border-radius: 5px;
     cursor: pointer;
+    transition: 0.2s ease;
+    font-size: 11px;
+    line-height: 1.4;
 }
 
-@media (max-width: 800px) {
+.calendar-event:hover {
+    filter: brightness(0.96);
+    transform: translateY(-1px);
+}
 
-    .action-box {
-        width: 140px;
-        height: 140px;
+.calendar-event strong {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.calendar-event span {
+    font-size: 11px;
+}
+
+.calendar-event small {
+    margin-top: 2px;
+    font-size: 10px;
+}
+
+
+/* ELÄINKOHTAISET TAPAHTUMAT */
+
+.event-alli {
+    background-color: var(--color-light);
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.event-urho {
+    background-color: #E7E0D3;
+    border-color: #8A7354;
+    color: #55452F;
+}
+
+.event-asta {
+    background-color: var(--color-accent-light);
+    border-color: var(--color-accent);
+    color: #684653;
+}
+
+
+/* VIIKKONÄKYMÄ */
+
+.week-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    border-top: 1px solid var(--color-light);
+    border-left: 1px solid var(--color-light);
+}
+
+.week-day {
+    min-width: 0;
+    min-height: 350px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    border-right: 1px solid var(--color-light);
+    border-bottom: 1px solid var(--color-light);
+}
+
+.week-day-name {
+    color: var(--color-secondary);
+    font-size: 12px;
+}
+
+.week-day > strong {
+    color: var(--color-primary);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.week-day .calendar-event {
+    align-self: stretch;
+}
+
+
+/* SIVUPALKKI */
+
+.calendar-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.calendar-side-card {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-light);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.calendar-side-card h3 {
+    color: var(--color-primary);
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+
+/* KUUKAUDEN YHTEENVETO */
+
+.calendar-stat {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    margin-bottom: 15px;
+    background-color: var(--color-light);
+    border-radius: 15px;
+}
+
+.calendar-stat strong {
+    color: var(--color-primary);
+    font-size: 30px;
+}
+
+.calendar-stat span {
+    color: var(--color-text);
+    font-size: 12px;
+}
+
+.calendar-animal-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.calendar-animal-stats div {
+    display: flex;
+    justify-content: space-between;
+    color: var(--color-text);
+    font-size: 13px;
+}
+
+.calendar-animal-stats strong {
+    color: var(--color-primary);
+}
+
+
+/* TAPAHTUMALUOKAT */
+
+.calendar-category-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.calendar-category-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--color-text);
+    font-size: 12px;
+}
+
+.calendar-category-list i {
+    color: var(--color-primary);
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+
+/* MODAL-IKKUNAT */
+
+.calendar-modal {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-light);
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.calendar-modal .modal-header {
+    padding: 22px 25px;
+    border-bottom: 1px solid var(--color-light);
+}
+
+.calendar-modal .modal-title {
+    color: var(--color-primary);
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.modal-subtitle {
+    color: var(--color-secondary);
+    font-size: 12px;
+}
+
+.calendar-modal .modal-body {
+    padding: 25px;
+}
+
+.calendar-modal .modal-footer {
+    padding: 15px 25px;
+    border-top: 1px solid var(--color-light);
+}
+
+.modal-detail {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.modal-detail > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background-color: var(--color-light);
+    color: var(--color-primary);
+    font-size: 18px;
+}
+
+.modal-detail div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.modal-detail span {
+    color: var(--color-secondary);
+    font-size: 12px;
+}
+
+.modal-detail strong {
+    color: var(--color-primary);
+    font-size: 14px;
+}
+
+.modal-notes {
+    padding: 15px;
+    background-color: var(--color-background);
+    border-radius: 13px;
+    color: var(--color-text);
+}
+
+.modal-notes strong {
+    color: var(--color-primary);
+    font-size: 13px;
+}
+
+.modal-notes p {
+    margin: 7px 0 0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* UUDEN TAPAHTUMAN LOMAKE */
+
+.calendar-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 17px;
+}
+
+.calendar-form-group label {
+    color: var(--color-primary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.calendar-form-group .form-control,
+.calendar-form-group .form-select {
+    border: 1px solid var(--color-light);
+    border-radius: 10px;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-size: 13px;
+    padding: 10px 12px;
+}
+
+.calendar-form-group .form-control:focus,
+.calendar-form-group .form-select:focus {
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 0 3px rgba(135, 151, 123, 0.15);
+}
+
+.calendar-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+
+    .calendar-layout {
+        grid-template-columns: 1fr;
     }
+
+    .calendar-sidebar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
 }
 
-/* MOBIILI */
+
+@media (max-width: 700px) {
+
+    .calendar-container {
+        padding: 0 20px;
+    }
+
+    .calendar-main {
+        padding: 15px;
+    }
+
+    .calendar-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .calendar-sidebar {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .calendar-day {
+        min-height: 95px;
+        padding: 5px;
+    }
+
+    .calendar-event {
+        padding: 5px;
+        font-size: 10px;
+    }
+
+    .calendar-event strong,
+    .calendar-event span {
+        font-size: 10px;
+    }
+
+    .week-day {
+        min-height: 250px;
+        padding: 5px;
+    }
+
+}
+
 
 @media (max-width: 480px) {
 
-    .responsive-container {
-        justify-content: center;
-        margin-top: 60px;
+    .calendar-container {
+        padding: 0 12px;
+        margin-top: 75px;
     }
 
-    .action-box {
-        width: 120px;
-        height: 120px;
-        text-align: center;
+    .calendar-heading {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .calendar-heading h1 {
+        font-size: 25px;
+    }
+
+    .calendar-heading p {
+        font-size: 12px;
+    }
+
+    .calendar-add-button {
+        padding: 10px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .calendar-main {
+        padding: 10px;
+        border-radius: 18px;
+    }
+
+    .calendar-navigation {
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+
+    .calendar-navigation h2 {
+        font-size: 17px;
+        min-width: 120px;
+    }
+
+    .calendar-nav-button,
+    .calendar-today-button {
+        padding: 7px 9px;
+        font-size: 12px;
+    }
+
+    .calendar-filters {
+        gap: 8px;
+    }
+
+    .filter-options {
+        gap: 5px;
+    }
+
+    .calendar-filter {
+        padding: 5px 10px;
+        font-size: 11px;
+    }
+
+    .calendar-weekday {
+        padding: 9px 2px;
+        font-size: 11px;
+    }
+
+    .calendar-day {
+        min-height: 78px;
+        padding: 3px;
+    }
+
+    .calendar-day-number {
+        width: 24px;
+        height: 24px;
+        font-size: 11px;
+        margin-bottom: 3px;
+    }
+
+    .calendar-event {
+        padding: 3px;
+        margin-top: 3px;
+        border-left-width: 2px;
+        border-radius: 4px;
+        overflow-wrap: anywhere;
+    }
+
+    .calendar-event strong,
+    .calendar-event span {
+        font-size: 9px;
+    }
+
+    .calendar-event small {
+        font-size: 8px;
+    }
+
+    .calendar-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .week-grid {
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
+
+    .week-day {
+        min-height: 200px;
+        padding: 3px;
+    }
+
+    .week-day-name {
+        font-size: 10px;
+    }
+
+    .week-day > strong {
         font-size: 15px;
     }
 
-    .action-box .lucide-icon {
-        font-size: 20px;
-    }
-}
-
-
-/* ELÄINVALIKKO */
-
-.animals-section {
-    margin-top: 50px;
-    text-align: center;
-}
-
-.animals-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    justify-content: center;
-    margin-top: 30px;
-}
-
-.animal-button {
-    width: 190px;
-    border-radius: var(--border-radius-button);
-    text-align: center;
-    text-decoration: none;
-    transition: 0.3s ease;
-}
-
-.animal-button img {
-    width: 100%;
-    object-fit: cover;
-    border-radius: var(--border-radius-button);
-}
-
-.animal-button:hover {
-    transform: translateY(-10px);
-}
-
-@media (max-width: 725px) {
-
-    .animals-container {
-        justify-content: center;
+    .week-day .calendar-event {
+        padding: 3px;
     }
 
-    .animal-button {
-        width: 160px;
-    }
-}
-
-/* MOBIILI */
-
-@media (max-width: 480px) {
-
-    .animals-container {
-        justify-content: center;
-        margin-top: 15px;
+    .calendar-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
     }
 
-    .animal-button {
-        width: 120px;
-    }
-
-    .animals-section {
-    margin-top: 30px;
-    }
 }
 
-
-/* TULEVAT TAPAHTUMAT */
-
-.calendar-box {
-    width: 70%;
-    max-width: 800px;
-    padding: 20px;
-    margin: 60px auto 0;
-    border-radius: var(--border-radius-box);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    background-color: var(--color-mist);
-}
-
-.calendar-box h3 {
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-.flex-container { 
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 15px;
-    width: 100%;
-}
-
-.box {
-    display: flex;
-    align-items: center;
-    text-align: center;
-    justify-content: center;
-    background-color: var(--color-lgreen);
-    height: 80px;
-    width: 100%;
-    border-radius: var(--border-radius-button);
-    color: var(--color-white);
-}
- 
-.flex-container a {
-    text-decoration: none;
-    background-color: var(--color-green);
-    color: var(--color-white);
-    padding: 10px;
-    border-radius: var(--border-radius-button);
-    text-align: center;
-    margin-top: 40px;
-    width: 70%;
-    align-self: center;
-}
-
-.flex-container a:hover {
-    background-color: var(--color-lgreen);
-    color: var(--color-white);
-    text-decoration: none;
-}
-
-@media (max-width: 800px) {
-
-    .calendar-box {
-        width: 90%;
-        max-width: 400px;
-        height: auto;
-        margin: 30px auto;
-        justify-content: center;
-    }
-
-    .flex-container {
-        width: 100%;
-    }
-}
-
-/* MOBIILI */
-
-@media (max-width: 480px) {
-
-    .calendar-box {
-        width: 90%;
-        max-width: 400px;
-        height: auto;
-        margin: 50px auto;
-        justify-content: center;
-    }
-
-    .flex-container {
-        width: 100%;
-    }
-}
 
 
 
@@ -950,14 +1580,14 @@ footer {
 }
 
 .next-page a {
-    color: var(--color-white);
+    color: var(--color-background);
 }
 
 .left-page, .right-page {
-    background-color: var(--color-green);
+    background-color: var(--color-primary);
     border-radius: 50%;
     margin-bottom: 20px;
-    color: var(--color-white);
+    color: var(--color-background);
     padding: 5px;
     width: 40px;
     height: 40px;
@@ -984,9 +1614,9 @@ footer {
 .animal-hero {
     display: grid;
     grid-template-columns: 0.82fr 1fr;
-    background-color: var(--color-green);
-    color: var(--color-white);
-    border-radius: var(--border-radius-box);
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    border-radius: 30px;
     overflow: hidden;
 }
 
@@ -1005,7 +1635,7 @@ footer {
 }
 
 .animal-hero-info h1 {
-    color: var(--color-white);
+    color: var(--color-background);
     font-size: 52px;
     margin: 15px 0 0;
 }
@@ -1017,9 +1647,9 @@ footer {
 }
 
 .animal-label {
-    background-color: var(--color-lgreen);
+    background-color: var(--color-secondary);
     padding: 8px 16px;
-    border-radius: var(--border-radius-button);
+    border-radius: 50px;
     width: fit-content;
     font-size: 14px;
 }
@@ -1028,7 +1658,7 @@ footer {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
-    border-top: 1px solid rgba(255,255,255,0.3);
+    border-top: 1px solid rgba(255,255,255,0.3); /*-----------------------------------------------------------------------*/
     padding-top: 20px;
 }
 
@@ -1058,14 +1688,14 @@ footer {
 
 .animal-tabs {
     margin-top: 25px;
-    border-bottom: 2px solid var(--color-green);
+    border-bottom: 2px solid var(--color-primary);
     flex-wrap: nowrap;
     overflow-x: auto;
     overflow-y: hidden;
 }
 
 .animal-tabs .nav-link {
-    color: var(--color-green);
+    color: var(--color-primary);
     border-radius: 20px 20px 0 0;
     padding: 14px 20px;
     white-space: nowrap;
@@ -1077,13 +1707,13 @@ footer {
 }
 
 .animal-tabs .nav-link:hover {
-    background-color: var(--color-mist);
+    background-color: var(--color-light);
 }
 
 .animal-tabs .nav-link.active {
-    background-color: var(--color-green);
-    color: var(--color-white);
-    border-color: var(--color-green);
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    border-color: var(--color-primary);
 }
 
 
@@ -1103,14 +1733,14 @@ footer {
 /* TIETOKORTIT */
 
 .profile-section {
-    background-color: var(--color-white);
-    border: 1px solid var(--color-mist);
+    background-color: var(--color-background);
+    border: 1px solid var(--color-light);
     border-radius: 20px;
     padding: 22px;
 }
 
 .profile-section h2 {
-    color: var(--color-green);
+    color: var(--color-primary);
     font-size: 23px;
     margin-bottom: 20px;
 }
@@ -1130,14 +1760,14 @@ footer {
     display: flex;
     align-items: center;
     gap: 15px;
-    background-color: var(--color-mist);
+    background-color: var(--color-light);
     border-radius: 20px;
     padding: 17px;
     min-width: 0;
 }
 
 .detail-card .lucide-icon {
-    color: var(--color-green);
+    color: var(--color-primary);
 }
 
 .detail-card div {
@@ -1148,11 +1778,11 @@ footer {
 
 .detail-card span {
     font-size: 13px;
-    color: #555;
+    color: var(--color-text); /*-----------------------------------------------------------------------*/
 }
 
 .detail-card strong {
-    color: var(--color-green);
+    color: var(--color-primary);
     font-size: 16px;
     overflow-wrap: anywhere;
 }
@@ -1169,7 +1799,7 @@ footer {
     display: flex;
     gap: 15px;
     padding: 15px 0;
-    border-bottom: 1px solid var(--color-mist);
+    border-bottom: 1px solid var(--color-light);
 }
 
 .event-item:last-child {
@@ -1180,8 +1810,8 @@ footer {
     width: 45px;
     height: 45px;
     min-width: 45px;
-    background-color: var(--color-mist);
-    color: var(--color-green);
+    background-color: var(--color-light);
+    color: var(--color-primary);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -1195,12 +1825,12 @@ footer {
 }
 
 .event-item strong {
-    color: var(--color-green);
+    color: var(--color-primary);
 }
 
 .event-item span {
     font-size: 13px;
-    color: #777;
+    color: var(--color-text); /*-----------------------------------------------------------------------*/
 }
 
 .event-item p {
@@ -1216,7 +1846,7 @@ footer {
 }
 
 .description-section p {
-    background-color: var(--color-mist);
+    background-color: var(--color-light);
     border-radius: 15px;
     padding: 20px;
     margin: 0;
