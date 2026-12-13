@@ -13,8 +13,9 @@
 
 <body>
 
-    <!-- DESKTOP-NAVIGAATIO -->
+    <!-- NAVIGAATIO -->
 
+    <!-- Desktop -->
     <nav class="sidebar">
         <img src="/Final_project/images/logovaalea.png" alt="Logo" class="logo">
         <a href="index.html">
@@ -40,8 +41,7 @@
         </div>
     </nav>
 
-    <!-- MOBIILINAVIGAATIO -->
-
+    <!-- Mobiili -->
     <input type="checkbox" id="menu-toggle">
 
     <label for="menu-toggle" class="menu-button">
@@ -80,252 +80,217 @@
 
     </nav>
 
-<main class="animal-profile">
 
-    <div class="next-page">
-        <div class="left-page">
-            <a href="/Final_project/asta.html">
-                <i data-lucide="arrow-left" class="lucide-icon"></i>
-            </a>
-        </div>
-        <div class="right-page">
-            <a href="/Final_project/alli.html">
-                <i data-lucide="arrow-right" class="lucide-icon"></i>
-            </a>
-        </div>
-    </div>
+    <!-- ELÄINPROFIILI -->
 
-    <!-- ELÄIMEN PROFIILIOTSIKKO -->
+    <main class="animal-profile">
 
-    <section class="animal-hero">
-
-        <div class="animal-hero-image">
-            <img src="/Final_project/images/urho.jpg" alt="Asta">
+        <div class="next-page">
+            <div class="left-page">
+                <a href="/Final_project/asta.html">
+                    <i data-lucide="arrow-left" class="lucide-icon"></i>
+                </a>
+            </div>
+            <div class="right-page">
+                <a href="/Final_project/alli.html">
+                    <i data-lucide="arrow-right" class="lucide-icon"></i>
+                </a>
+            </div>
         </div>
 
-        <div class="animal-hero-info">
-            <h1>Urho</h1>
-            <p class="animal-subtitle">Hiittanan Sirius</p>
+        <!-- Profiilikortti -->
+        <section class="animal-hero">
 
-            <div class="hero-details">
-                <div>
-                    <i data-lucide="calendar" class="lucide-icon"></i>
-                    <span>Ikä</span>
-                    <strong>8 kuukautta</strong>
+            <div class="animal-hero-image">
+                <img src="/Final_project/images/urho.jpg" alt="Asta">
+            </div>
+
+            <div class="animal-hero-info">
+                <h1>Urho</h1>
+                <p class="animal-subtitle">Hiittanan Sirius</p>
+
+                <div class="hero-details">
+                    <div>
+                        <i data-lucide="calendar" class="lucide-icon"></i>
+                        <span>Ikä</span>
+                        <strong>8 kuukautta</strong>
+                    </div>
                 </div>
             </div>
-        </div>
 
-    </section>
+        </section>
 
+        <!-- Välilehdet -->
+        <ul class="nav nav-tabs animal-tabs" id="animalTabs" role="tablist">
 
-    <!-- PROFIILIN VÄLILEHDET -->
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="overview-tab" data-bs-toggle="tab" data-bs-target="#overview"
+                    type="button" role="tab">
+                    <i data-lucide="info" class="lucide-icon"></i>
+                    Yleiskatsaus
+                </button>
+            </li>
 
-    <ul class="nav nav-tabs animal-tabs" id="animalTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="diary-tab" data-bs-toggle="tab" data-bs-target="#diary" type="button"
+                    role="tab">
+                    <i data-lucide="notebook-pen" class="lucide-icon"></i>
+                    Päiväkirja
+                </button>
+            </li>
 
-        <li class="nav-item" role="presentation">
-            <button class="nav-link active"
-                id="overview-tab"
-                data-bs-toggle="tab"
-                data-bs-target="#overview"
-                type="button" role="tab">
-                <i data-lucide="info" class="lucide-icon"></i>
-                Yleiskatsaus
-            </button>
-        </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="reminders-tab" data-bs-toggle="tab" data-bs-target="#reminders" type="button"
+                    role="tab">
+                    <i data-lucide="bell" class="lucide-icon"></i>
+                    Muistutukset
+                </button>
+            </li>
 
-        <li class="nav-item" role="presentation">
-            <button class="nav-link"
-                id="diary-tab"
-                data-bs-toggle="tab"
-                data-bs-target="#diary"
-                type="button" role="tab">
-                <i data-lucide="notebook-pen" class="lucide-icon"></i>
-                Päiväkirja
-            </button>
-        </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="health-tab" data-bs-toggle="tab" data-bs-target="#health" type="button"
+                    role="tab">
+                    <i data-lucide="heart-pulse" class="lucide-icon"></i>
+                    Terveys
+                </button>
+            </li>
 
-        <li class="nav-item" role="presentation">
-            <button class="nav-link"
-                id="calendar-tab"
-                data-bs-toggle="tab"
-                data-bs-target="#calendar"
-                type="button" role="tab">
-                <i data-lucide="bell" class="lucide-icon"></i>
-                Muistutukset
-            </button>
-        </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="files-tab" data-bs-toggle="tab" data-bs-target="#files" type="button"
+                    role="tab">
+                    <i data-lucide="folder" class="lucide-icon"></i>
+                    Tiedostot
+                </button>
+            </li>
 
-        <li class="nav-item" role="presentation">
-            <button class="nav-link"
-                id="health-tab"
-                data-bs-toggle="tab"
-                data-bs-target="#health"
-                type="button" role="tab">
-                <i data-lucide="heart-pulse" class="lucide-icon"></i>
-                Terveys
-            </button>
-        </li>
-
-        <li class="nav-item" role="presentation">
-            <button class="nav-link"
-                id="files-tab"
-                data-bs-toggle="tab"
-                data-bs-target="#files"
-                type="button" role="tab">
-                <i data-lucide="folder" class="lucide-icon"></i>
-                Tiedostot
-            </button>
-        </li>
-
-    </ul>
+        </ul>
 
 
-    <!-- VÄLILEHTIEN SISÄLTÖ -->
+        <!-- Välilehtien sisältö -->
+        <div class="tab-content animal-tab-content">
 
-    <div class="tab-content animal-tab-content">
+            <!-- Yleiskatsaus -->
+            <div class="tab-pane fade show active" id="overview" role="tabpanel" aria-labelledby="overview-tab">
 
-        <!-- YLEISKATSAUS -->
+                <div class="overview-grid">
 
-        <div class="tab-pane fade show active"
-            id="overview" role="tabpanel"
-            aria-labelledby="overview-tab">
+                    <!-- Perustiedot -->
+                    <section class="profile-section">
+                        <h2>
+                            <i data-lucide="info" class="lucide-icon"></i>
+                            Perustiedot
+                        </h2>
 
-            <div class="overview-grid">
+                        <div class="details-grid">
 
-                <!-- PERUSTIEDOT -->
+                            <div class="detail-card">
+                                <i data-lucide="dna" class="lucide-icon"></i>
+                                <div>
+                                    <span>Rotu</span>
+                                    <strong>Suomenlapinkoira</strong>
+                                </div>
+                            </div>
 
-                <section class="profile-section">
-                    <h2>
-                        <i data-lucide="info" class="lucide-icon"></i>
-                        Perustiedot
-                    </h2>
+                            <div class="detail-card">
+                                <i data-lucide="venus-and-mars" class="lucide-icon"></i>
+                                <div>
+                                    <span>Sukupuoli</span>
+                                    <strong>Uros</strong>
+                                </div>
+                            </div>
 
-                    <div class="details-grid">
+                            <div class="detail-card">
+                                <i data-lucide="calendar-heart" class="lucide-icon"></i>
+                                <div>
+                                    <span>Syntymäpäivä</span>
+                                    <strong>28.3.2026</strong>
+                                </div>
+                            </div>
 
-                        <div class="detail-card">
-                            <i data-lucide="dna" class="lucide-icon"></i>
+                            <div class="detail-card">
+                                <i data-lucide="weight" class="lucide-icon"></i>
+                                <div>
+                                    <span>Paino</span>
+                                    <strong>19,6 kg</strong>
+                                </div>
+                            </div>
+
+                        </div>
+                    </section>
+
+                    <!-- Tulevat tapahtumat -->
+                    <section class="profile-section events-section">
+                        <h2>
+                            <i data-lucide="clock-fading" class="lucide-icon"></i>
+                            Tulevat tapahtumat
+                        </h2>
+
+                        <div class="event-item">
+                            <div class="event-icon">
+                                <i class="bi bi-calendar"></i>
+                            </div>
+
                             <div>
-                                <span>Rotu</span>
-                                <strong>Suomenlapinkoira</strong>
+                                <strong>Pentutreffit</strong>
+                                <span>16.12.2026</span>
+                                <p>Vantaan koiraliikuntametsä. Torron ja Nipsun kanssa.</p>
                             </div>
                         </div>
 
-                        <div class="detail-card">
-                            <i data-lucide="venus-and-mars" class="lucide-icon"></i>
-                            <div>
-                                <span>Sukupuoli</span>
-                                <strong>Uros</strong>
-                            </div>
-                        </div>
+                    </section>
 
-                        <div class="detail-card">
-                            <i data-lucide="calendar-heart" class="lucide-icon"></i>
-                            <div>
-                                <span>Syntymäpäivä</span>
-                                <strong>28.3.2026</strong>
-                            </div>
-                        </div>
+                    <!-- Esittely -->
+                    <section class="profile-section description-section">
+                        <h2>
+                            <i data-lucide="heart" class="lucide-icon"></i>
+                            Urhosta
+                        </h2>
 
-                        <div class="detail-card">
-                            <i data-lucide="weight" class="lucide-icon"></i>
-                            <div>
-                                <span>Paino</span>
-                                <strong>19,6 kg</strong>
-                            </div>
-                        </div>
+                        <p>
+                            Tähän voit kirjoittaa vapaamuotoisen esittelyn eläimestäsi. Kerro esimerkiksi sen
+                            luonteesta, taustasta ja muista tärkeistä asioista.
+                        </p>
+                    </section>
 
-                    </div>
-                </section>
+                </div>
 
+            </div>
 
-                <!-- VIIMEISIMMÄT TAPAHTUMAT -->
+            <!-- Päiväkirja -->
+            <div class="tab-pane fade" id="diary" role="tabpanel">
+                <h2>Päiväkirja</h2>
+                <p>Allin päiväkirjamerkinnät näkyvät täällä.</p>
+            </div>
 
-                <section class="profile-section events-section">
-                    <h2>
-                        <i data-lucide="clock-fading" class="lucide-icon"></i>
-                        Viimeisimmät tapahtumat
-                    </h2>
+            <!-- Muistutukset -->
+            <div class="tab-pane fade" id="calendar" role="tabpanel">
+                <h2>Muistutukset</h2>
+                <p>Allin muistutukset näkyvät täällä.</p>
+            </div>
 
-                    <div class="event-item">
-                        <div class="event-icon">
-                            <i class="bi bi-calendar-check"></i>
-                        </div>
+            <!-- Terveys -->
+            <div class="tab-pane fade" id="health" role="tabpanel">
+                <h2>Terveys</h2>
+                <p>Allin terveystiedot näkyvät täällä.</p>
+            </div>
 
-                        <div>
-                            <strong>Esimerkkitapahtuma</strong>
-                            <span>12.11.2026</span>
-                            <p>Tapahtuman kuvaus näkyy tässä.</p>
-                        </div>
-                    </div>
-
-                    <div class="event-item">
-                        <div class="event-icon">
-                            <i data-lucide="notebook-pen" class="lucide-icon"></i>
-                        </div>
-
-                        <div>
-                            <strong>Esimerkkimerkintä</strong>
-                            <span>28.10.2026</span>
-                            <p>Viimeisin päiväkirjamerkintä.</p>
-                        </div>
-                    </div>
-
-                </section>
-
-
-                <!-- ELÄIMEN ESITTELY -->
-
-                <section class="profile-section description-section">
-                    <h2>
-                        <i data-lucide="heart" class="lucide-icon"></i>
-                        Urhosta
-                    </h2>
-
-                    <p>
-                        Tähän voit kirjoittaa vapaamuotoisen esittelyn eläimestäsi. Kerro esimerkiksi sen luonteesta, taustasta ja muista tärkeistä asioista.
-                    </p>
-                </section>
-
+            <!-- Tiedostot -->
+            <div class="tab-pane fade" id="files" role="tabpanel">
+                <h2>Tiedostot</h2>
+                <p>Allin kuvat ja asiakirjat näkyvät täällä.</p>
             </div>
 
         </div>
 
+    </main>
 
-        <!-- MUUT VÄLILEHDET -->
-
-        <div class="tab-pane fade" id="diary" role="tabpanel">
-            <h2>Päiväkirja</h2>
-            <p>Urhon päiväkirjamerkinnät näkyvät täällä.</p>
-        </div>
-
-        <div class="tab-pane fade" id="calendar" role="tabpanel">
-            <h2>Muistutukset</h2>
-            <p>Urhon muistutukset näkyvät täällä.</p>
-        </div>
-
-        <div class="tab-pane fade" id="health" role="tabpanel">
-            <h2>Terveys</h2>
-            <p>Urhon terveystiedot näkyvät täällä.</p>
-        </div>
-
-        <div class="tab-pane fade" id="files" role="tabpanel">
-            <h2>Tiedostot</h2>
-            <p>Urhon kuvat ja asiakirjat näkyvät täällä.</p>
-        </div>
-
-    </div>
-
-</main>
-
-    
     <footer>
         <p>Copyright 2026 Otusto</p>
     </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://unpkg.com/lucide@latest"></script>
-<script>lucide.createIcons();</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
 
 </body>
 

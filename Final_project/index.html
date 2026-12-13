@@ -13,8 +13,9 @@
 
 <body>
 
-<!-- DESKTOP-NAVIGAATIO -->
+    <!-- NAVIGAATIO -->
 
+    <!-- Desktop -->
     <nav class="sidebar">
         <img src="/Final_project/images/logovaalea.png" alt="Logo" class="logo">
         <a href="index.html">
@@ -40,8 +41,7 @@
         </div>
     </nav>
 
-<!-- MOBIILINAVIGAATIO -->
-
+    <!-- Mobiili -->
     <input type="checkbox" id="menu-toggle">
 
     <label for="menu-toggle" class="menu-button">
@@ -78,214 +78,433 @@
             </ul>
         </div>
 
-    </nav>  
+    </nav>
 
 
-<main class="home-container">
+    <!-- ETUSIVU -->
 
-    <!-- Tervetuloa-osio -->
-    <section class="home-welcome">
-        <div>
-            <img src="/Final_project/images/logovaalea.png" alt="Logo" class="title-logo">
-            <h1>Tervetuloa Otustoon!</h1>
-            <p>Kaikki tärkeä lemmikkiesi arjesta yhdessä paikassa</p>
-        </div>
-    </section>
+    <main class="home-container">
 
-
-    <!-- Etusivun sisältöruudukko -->
-    <div class="home-grid">
-
-        <!-- Lemmikkini -->
-        <section class="home-section">
-            
-        <h2>Lemmikkini</h2>
-
-            <div class="home-animal-grid">
-
-                <a href="alli.html" class="home-animal-card">
-                    <img src="images/alli.jpg" alt="Alli">
-                    <div class="home-animal-title">
-                        <h3>Alli</h3>
-                    </div>
-                </a>
-
-                <a href="asta.html" class="home-animal-card">
-                    <img src="images/asta.jpg" alt="Asta">
-                    <div class="home-animal-title">
-                        <h3>Asta</h3>
-                    </div>
-                </a>
-
-                <a href="urho.html" class="home-animal-card">
-                    <img src="images/urho.jpg" alt="Urho">
-                    <div class="home-animal-title">
-                        <h3>Urho</h3>
-                    </div>
-                </a>
-
+        <!-- Otsikkoalue -->
+        <section class="home-heading">
+            <div>
+                <img src="/Final_project/images/logovaalea.png" alt="Logo" class="heading-logo">
+                <h1>Otusto</h1>
+                <p>Lemmikkiesi tiedot, tapahtumat ja arjen asiat.</p>
             </div>
         </section>
 
 
-        <!-- Oikean palstan sisällöt -->
-        <div class="home-side-column">
+        <div class="home-grid">
 
-            <!-- Pikavalikko -->
+            <!-- Otukseni-laatikko -->
             <section class="home-section">
-                <h2>Pikavalikko</h2>
+                <h2>Otukseni</h2>
 
-                <div class="home-action-list">
-                    <a href="#" class="home-action-card">
-                        <span class="home-action-icon">
-                            <i class="bi bi-journal-plus"></i>
-                        </span>
-                        <span>
-                            <strong>Lisää merkintä</strong>
-                            <small>Kirjaa ylös päivän kuulumiset</small>
-                        </span>
-                        <i class="bi bi-chevron-right"></i>
+                <div class="home-animal-grid">
+
+                    <a href="alli.html" class="home-animal-card">
+                        <img src="images/alli.jpg" alt="Alli">
+                        <div class="home-animal-title">
+                            <h3>Alli</h3>
+                        </div>
                     </a>
 
-                    <a href="#" class="home-action-card">
-                        <span class="home-action-icon">
-                            <i class="bi bi-calendar-plus"></i>
-                        </span>
-                        <span>
-                            <strong>Lisää tapahtuma</strong>
-                            <small>Suunnittele tulevia menoja</small>
-                        </span>
-                        <i class="bi bi-chevron-right"></i>
+                    <a href="asta.html" class="home-animal-card">
+                        <img src="images/asta.jpg" alt="Asta">
+                        <div class="home-animal-title">
+                            <h3>Asta</h3>
+                        </div>
                     </a>
+
+                    <a href="urho.html" class="home-animal-card">
+                        <img src="images/urho.jpg" alt="Urho">
+                        <div class="home-animal-title">
+                            <h3>Urho</h3>
+                        </div>
+                    </a>
+
                 </div>
-
             </section>
 
 
-            <!-- Muistutukset -->
-            <section class="home-section">
-                
-                <div class="home-reminder-heading">
+            <div class="home-side-column">
+
+                <!-- Pikavalikko -->
+                <section class="home-section">
+                    <h2>Pikavalikko</h2>
+
+                    <div class="home-action-list">
+
+                        <button class="home-action-card-add-button" type="button" data-bs-toggle="modal"
+                            data-bs-target="#addEntryModal">
+                            <i class="bi bi-journal-plus"></i>
+                            <span>
+                                <strong>Lisää merkintä</strong>
+                                <small>Kirjaa ylös päivän kuulumiset</small>
+                            </span>
+                        </button>
+
+                        <button class="home-action-card-add-button" type="button" data-bs-toggle="modal"
+                            data-bs-target="#addQuickEventModal">
+                            <i class="bi bi-calendar-plus"></i>
+                            <span>
+                                <strong>Lisää tapahtuma</strong>
+                                <small>Suunnittele tulevia menoja</small>
+                            </span>
+                        </button>
+
+                    </div>
+
+                    <!-- Lisää merkintä -->
+                    <div class="modal fade" id="addEntryModal" tabindex="-1" aria-labelledby="addEntryTitle"
+                        aria-hidden="true">
+
+                        <div class="modal-dialog modal-dialog-centered">
+
+                            <div class="modal-content home-action-card-modal">
+
+                                <div class="modal-header">
+                                    <div>
+                                        <h2 class="modal-title" id="addEntryTitle">Lisää merkintä päiväkirjaan</h2>
+                                    </div>
+
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Sulje"></button>
+                                </div>
+
+                                <form>
+
+                                    <div class="modal-body">
+
+                                        <div class="action-card-form-group">
+                                            <label for="entry-animal">Eläin</label>
+                                            <select class="form-select" id="entry-animal">
+                                                <option selected disabled>Valitse eläin</option>
+                                                <option>Alli</option>
+                                                <option>Asta</option>
+                                                <option>Urho</option>
+                                            </select>
+                                        </div>
+
+                                        <div class="action-card-form-row">
+
+                                            <div class="action-card-form-group">
+                                                <label for="entry-date">Päivämäärä</label>
+                                                <input type="date" class="form-control" id="entry-date">
+                                            </div>
+
+                                        </div>
+
+                                        <div class="action-card-form-group">
+                                            <label for="entry-category">Tapahtumaluokka</label>
+                                            <select class="form-select" id="entry-category">
+                                                <option>Valitse luokka</option>
+                                                <option>Terveys ja eläinlääkäri</option>
+                                                <option>Hoito ja hyvinvointi</option>
+                                                <option>Liikunta ja harrastukset</option>
+                                                <option>Muut tapahtumat</option>
+                                            </select>
+                                        </div>
+
+                                        <div class="action-card-form-group">
+                                            <label for="entry-notes">Huomiot</label>
+                                            <textarea class="form-control" id="entry-notes" rows="3"
+                                                placeholder="Kirjoita muistiin..."></textarea>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button type="button" class="calendar-cancel-button"
+                                            data-bs-dismiss="modal">Peruuta</button>
+
+                                        <button type="button" class="calendar-add-button">
+                                            Lisää merkintä
+                                        </button>
+                                    </div>
+
+                                </form>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Lisää tapahtuma -->
+                    <div class="modal fade" id="addQuickEventModal" tabindex="-1" aria-labelledby="addEventTitle"
+                        aria-hidden="true">
+
+                        <div class="modal-dialog modal-dialog-centered">
+
+                            <div class="modal-content home-action-card-modal">
+
+                                <div class="modal-header">
+                                    <div>
+                                        <h2 class="modal-title" id="addEventTitle">Lisää tapahtuma kalenteriin</h2>
+                                    </div>
+
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Sulje"></button>
+                                </div>
+
+                                <form>
+
+                                    <div class="modal-body">
+
+                                        <div class="action-card-form-group">
+                                            <label for="event-name">Tapahtuman nimi</label>
+                                            <input type="text" class="form-control" id="event-name"
+                                                placeholder="Esim. Eläinlääkäri">
+                                        </div>
+
+                                        <div class="action-card-form-group">
+                                            <label for="event-animal">Eläin</label>
+                                            <select class="form-select" id="event-animal">
+                                                <option selected disabled>Valitse eläin</option>
+                                                <option>Alli</option>
+                                                <option>Asta</option>
+                                                <option>Urho</option>
+                                            </select>
+                                        </div>
+
+                                        <div class="action-card-form-row">
+
+                                            <div class="action-card-form-group">
+                                                <label for="event-date">Päivämäärä</label>
+                                                <input type="date" class="form-control" id="event-date">
+                                            </div>
+
+                                            <div class="action-card-form-group">
+                                                <label for="event-time">Kellonaika</label>
+                                                <input type="time" class="form-control" id="event-time">
+                                            </div>
+
+                                        </div>
+
+                                        <div class="action-card-form-group">
+                                            <label for="event-category">Tapahtumaluokka</label>
+                                            <select class="form-select" id="event-category">
+                                                <option>Valitse luokka</option>
+                                                <option>Terveys ja eläinlääkäri</option>
+                                                <option>Hoito ja hyvinvointi</option>
+                                                <option>Liikunta ja harrastukset</option>
+                                                <option>Muut tapahtumat</option>
+                                            </select>
+                                        </div>
+
+                                        <div class="action-card-form-group">
+                                            <label for="event-notes">Lisätiedot</label>
+                                            <textarea class="form-control" id="event-notes" rows="3"
+                                                placeholder="Kirjoita lisätietoja..."></textarea>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button type="button" class="calendar-cancel-button"
+                                            data-bs-dismiss="modal">Peruuta</button>
+
+                                        <button type="button" class="calendar-add-button">
+                                            Lisää tapahtuma
+                                        </button>
+                                    </div>
+
+                                </form>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- Muistutukset -->
+                <section class="home-section">
                     <h2>Muistutukset</h2>
-                    <i data-lucide="bell" class="lucide-icon"></i>
-                </div>
 
-                <div class="home-reminder-list">
+                    <div class="home-reminder-list">
 
-                    <div class="home-reminder-item">
-                        <input type="checkbox" id="checkbox-1" class="checkbox">
+                        <div class="home-reminder-item">
+                            <input type="checkbox" id="checkbox-1" class="checkbox">
                             <label for="checkbox-1" class="checkbox-label"></label>
-                        <div class="home-reminder-content">
-                            <strong>Harjaa</strong>
-                            <p><i class="bi bi-clock"></i> Tänään</p>
+                            <div class="home-reminder-content">
+                                <strong>Harjaa</strong>
+                                <p><i class="bi bi-clock"></i> Tänään</p>
+                            </div>
+                            <div class="home-reminder-animals">
+                                <span class="home-reminder-animal">Asta</span>
+                                <span class="home-reminder-animal">Urho</span>
+                            </div>
                         </div>
-                        <div class="home-reminder-animals">
-                            <span class="home-reminder-animal">Asta</span>
-                            <span class="home-reminder-animal">Urho</span>
-                        </div>
-                    </div>
 
-                    <div class="home-reminder-item">
-                        <input type="checkbox" id="checkbox-2" class="checkbox">
+                        <div class="home-reminder-item">
+                            <input type="checkbox" id="checkbox-2" class="checkbox">
                             <label for="checkbox-2" class="checkbox-label"></label>
-                        <div class="home-reminder-content">
-                            <strong>Leikkaa kynnet</strong>
-                            <p><i class="bi bi-clock"></i> Viikonloppuna</p>
+                            <div class="home-reminder-content">
+                                <strong>Leikkaa kynnet</strong>
+                                <p><i class="bi bi-clock"></i> Viikonloppuna</p>
+                            </div>
+                            <div class="home-reminder-animals">
+                                <span class="home-reminder-animal">Asta</span>
+                            </div>
                         </div>
-                        <div class="home-reminder-animals">
-                            <span class="home-reminder-animal">Asta</span>
-                        </div>
-                    </div>
 
-                    <div class="home-reminder-item">
-                        <input type="checkbox" id="checkbox-3" class="checkbox">
+                        <div class="home-reminder-item">
+                            <input type="checkbox" id="checkbox-3" class="checkbox">
                             <label for="checkbox-3" class="checkbox-label"></label>
-                        <div class="home-reminder-content">
-                            <strong>Raspaus ja rokotus</strong>
-                            <p><i class="bi bi-clock"></i> 23.03. mennessä - varaa 03 alussa</p>
+                            <div class="home-reminder-content">
+                                <strong>Hieronta</strong>
+                                <p><i class="bi bi-clock"></i> Varaa ensiviikolle</p>
+                            </div>
+                            <div class="home-reminder-animals">
+                                <span class="home-reminder-animal">Alli</span>
+                            </div>
                         </div>
-                        <div class="home-reminder-animals">
-                            <span class="home-reminder-animal">Alli</span>
-                        </div>
+
                     </div>
 
                     <div class="add-home-reminder-item">
-                        <div>
+
+                        <button class="home-reminder-item-add-button" type="button" data-bs-toggle="modal"
+                            data-bs-target="#addReminderModal">
                             <i data-lucide="bell-plus" class="lucide-icon"></i>
                             <span>Lisää muistutus</span>
+                        </button>
+
+                        <div class="modal fade" id="addReminderModal" tabindex="-1" aria-labelledby="addReminderTitle"
+                            aria-hidden="true">
+
+                            <div class="modal-dialog modal-dialog-centered">
+
+                                <div class="modal-content home-reminder-modal">
+
+                                    <div class="modal-header">
+                                        <div>
+                                            <h2 class="modal-title" id="addReminderTitle">Lisää muistutus</h2>
+                                        </div>
+
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Sulje"></button>
+                                    </div>
+
+                                    <form>
+
+                                        <div class="modal-body">
+
+                                            <div class="home-reminder-item-form-group">
+                                                <label for="reminder-name">Muistutuksen nimi</label>
+                                                <input type="text" class="form-control" id="reminder-name"
+                                                    placeholder="Esim. Leikkaa kynnet">
+                                            </div>
+
+                                            <div class="reminder-form-group">
+                                                <label for="reminder-animal">Eläin</label>
+                                                <select class="form-select" id="reminder-animal">
+                                                    <option selected disabled>Valitse eläin</option>
+                                                    <option>Alli</option>
+                                                    <option>Asta</option>
+                                                    <option>Urho</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="reminder-form-row">
+
+                                                <div class="reminder-form-group">
+                                                    <label for="reminder-date">Päivämäärä</label>
+                                                    <input type="date" class="form-control" id="reminder-date">
+                                                </div>
+
+                                            </div>
+
+                                            <div class="reminder-form-group">
+                                                <label for="reminder-notes">Lisätiedot</label>
+                                                <textarea class="form-control" id="reminder-notes" rows="3"
+                                                    placeholder="Kirjoita lisätietoja..."></textarea>
+                                            </div>
+
+                                        </div>
+
+                                        <div class="modal-footer">
+                                            <button type="button" class="calendar-cancel-button"
+                                                data-bs-dismiss="modal">Peruuta</button>
+
+                                            <button type="button" class="calendar-add-button">
+                                                Lisää muistutus
+                                            </button>
+                                        </div>
+
+                                    </form>
+
+                                </div>
+                            </div>
                         </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- Tulevat tapahtumat -->
+            <section class="home-section home-events">
+                <div class="home-event-heading">
+                    <h2>Tulevat tapahtumat</h2>
+                    <a href="calendar.html">
+                        Avaa kalenteri <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="home-event-list">
+
+                    <div class="home-event-item-today">
+                        <div class="home-event-date-today">
+                            <strong>14</strong>
+                            <span>JOULU</span>
+                        </div>
+                        <div class="home-event-info-today">
+                            <strong>Eläinlääkäri</strong>
+                            <p><i class="bi bi-clock"></i> 11.00</p>
+                        </div>
+                        <span class="home-event-animal-today">Asta</span>
+                    </div>
+
+                    <div class="home-event-item">
+                        <div class="home-event-date">
+                            <strong>16</strong>
+                            <span>JOULU</span>
+                        </div>
+                        <div class="home-event-info">
+                            <strong>Pentutreffit</strong>
+                            <p><i class="bi bi-clock"></i> Koko päivä</p>
+                        </div>
+                        <span class="home-event-animal">Urho</span>
+                    </div>
+
+                    <div class="home-event-item">
+                        <div class="home-event-date">
+                            <strong>21</strong>
+                            <span>JOULU</span>
+                        </div>
+                        <div class="home-event-info">
+                            <strong>Kengitys</strong>
+                            <p><i class="bi bi-clock"></i> 13.30</p>
+                        </div>
+                        <span class="home-event-animal">Alli</span>
                     </div>
 
                 </div>
-
             </section>
 
         </div>
-
-
-        <!-- Tulevat tapahtumat -->
-        <section class="home-section home-events">
-            <div class="home-event-heading">
-                <h2>Tulevat tapahtumat</h2>
-                <a href="calendar.html">
-                    Avaa kalenteri <i class="bi bi-arrow-right"></i>
-                </a>
-            </div>
-
-            <div class="home-event-list">
-
-                <div class="home-event-item-today">
-                    <div class="home-event-date-today">
-                        <strong>14</strong>
-                        <span>JOULU</span>
-                    </div>
-                    <div class="home-event-info-today">
-                        <strong>Eläinlääkärikäynti</strong>
-                        <p><i class="bi bi-clock"></i> 11.00</p>
-                    </div>
-                    <span class="home-event-animal-today">Asta</span>
-                </div>
-
-                <div class="home-event-item">
-                    <div class="home-event-date">
-                        <strong>16</strong>
-                        <span>JOULU</span>
-                    </div>
-                    <div class="home-event-info">
-                        <strong>Pentutreffit</strong>
-                        <p><i class="bi bi-clock"></i> Koko päivä</p>
-                    </div>
-                    <span class="home-event-animal">Urho</span>
-                </div>
-
-                <div class="home-event-item">
-                    <div class="home-event-date">
-                        <strong>21</strong>
-                        <span>JOULU</span>
-                    </div>
-                    <div class="home-event-info">
-                        <strong>Kengitys</strong>
-                        <p><i class="bi bi-clock"></i> 13.30</p>
-                    </div>
-                    <span class="home-event-animal">Alli</span>
-                </div>
-
-            </div>
-        </section>
-
-    </div>
-</main>
-
-
-<!-- FOOTER -->
+    </main>
 
     <footer>
         <p>Copyright 2026 Otusto</p>
     </footer>
-    
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="https://unpkg.com/lucide@latest"></script>
-<script>lucide.createIcons();</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
 
 </body>
 
