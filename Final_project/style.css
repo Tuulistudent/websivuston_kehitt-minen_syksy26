@@ -272,6 +272,7 @@ footer {
 
 
 .home-container {
+    max-width: 1500px;
     margin: 20px auto;
     padding: 0 30px;
 }
